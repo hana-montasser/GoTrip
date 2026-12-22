@@ -1,0 +1,55 @@
+@model List<Hotel>
+@{
+    ViewData["Title"] = "Hotels";
+    ViewBag.Page = "hotels";
+    ViewBag.Css = "hotels.css";
+    var destinations = ViewBag.Destinations as List<Destination> ?? new List<Destination>();
+}
+
+<section class="page-hero">
+    <div class="container">
+        <span class="eyebrow">Places to stay</span>
+        <h1>Hotels for every budget.</h1>
+        <p>Sample stays from the database. Ratings and prices are for the project demo only.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <form class="filter-row" method="get">
+            <select name="destinationId" onchange="this.form.submit()">
+                <option value="">All cities</option>
+                @foreach (var item in destinations)
+                {
+                    <option value="@item.Id" selected="@(ViewBag.DestinationId as string == item.Id)">@item.Name</option>
+                }
+            </select>
+        </form>
+
+        @if (Model.Count == 0)
+        {
+            <div class="empty-state">
+                <h3>No hotels match this city.</h3>
+            </div>
+        }
+
+        <div class="hotel-grid">
+            @foreach (var hotel in Model)
+            {
+                <article class="card hotel-card">
+                    <img src="@hotel.ImageUrl" alt="@hotel.Name" />
+                    <div class="card-body">
+                        <span class="tag">@hotel.Tag</span>
+                        <h3>@hotel.Name</h3>
+                        <p>@hotel.City · @hotel.Stars stars · @hotel.Rating rating</p>
+                        <p class="muted">@hotel.Features</p>
+                        <div class="hotel-card-footer">
+                            <div class="price">$@hotel.Price.ToString("0")<small>per night, sample</small></div>
+                            <a class="btn btn-gold btn-small" href="@Url.Action("Details", "Hotels", new { id = hotel.Id })">View stay</a>
+                        </div>
+                    </div>
+                </article>
+            }
+        </div>
+    </div>
+</section>

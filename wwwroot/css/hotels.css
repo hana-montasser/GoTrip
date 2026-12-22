@@ -1,0 +1,35 @@
+/* Hotels page styles */
+.hotel-grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:24px
+}
+.hotel-card img {
+    height:230px;
+    width:100%;
+    object-fit:cover
+}
+
+@media (max-width: 760px) { .hotel-grid { grid-template-columns: 1fr; } }
+
+
+.hotel-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin-top: 18px;
+}
+
+.hotel-card .price small {
+    display: block;
+    color: var(--muted);
+    font-size: 0.75rem;
+}
+
+@media (max-width: 520px) {
+    .hotel-card-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

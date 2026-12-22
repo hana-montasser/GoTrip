@@ -1,0 +1,59 @@
+@model List<Destination>
+@{
+    ViewData["Title"] = "Destinations";
+    ViewBag.Page = "destinations";
+    ViewBag.Css = "destinations.css";
+}
+
+<section class="page-hero">
+    <div class="container">
+        <span class="eyebrow">Explore</span>
+        <h1>Destinations worth the journey.</h1>
+        <p>Filter by name, travel style or budget. Results come from the GoTrip database.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <form class="destination-toolbar" id="destination-filter" method="get">
+            <div class="filter-row" style="margin:0">
+                <input id="filter-q" name="q" value="@ViewBag.Query" placeholder="Search Cairo, Paris..." />
+                <select id="filter-type" name="type">
+                    <option value="">Any style</option>
+                    <option value="Beach" selected="@(ViewBag.Type as string == "Beach")">Beach</option>
+                    <option value="Culture" selected="@(ViewBag.Type as string == "Culture")">Culture</option>
+                    <option value="City" selected="@(ViewBag.Type as string == "City")">City</option>
+                    <option value="Adventure" selected="@(ViewBag.Type as string == "Adventure")">Adventure</option>
+                </select>
+                <select id="filter-budget" name="budget">
+                    <option value="">Any budget</option>
+                    <option value="Budget" selected="@(ViewBag.Budget as string == "Budget")">Budget</option>
+                    <option value="Mid-range" selected="@(ViewBag.Budget as string == "Mid-range")">Mid-range</option>
+                    <option value="Premium" selected="@(ViewBag.Budget as string == "Premium")">Premium</option>
+                </select>
+                <button class="btn btn-primary btn-small" type="submit">Filter</button>
+            </div>
+        </form>
+
+        <div class="destination-results" id="destination-results">
+            @if (Model.Count == 0)
+            {
+                <div class="empty-state" style="grid-column:1/-1">
+                    <h3>No places match those filters.</h3>
+                    <p>Try another city name, or clear the filters.</p>
+                </div>
+            }
+            else
+            {
+                foreach (var item in Model)
+                {
+                    <partial name="_DestinationCard" model="item" />
+                }
+            }
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <script src="~/js/destinations.js"></script>
+}

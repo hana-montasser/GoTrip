@@ -1,0 +1,2283 @@
+{
+  "destinations": [
+    {
+      "id": "hurghada",
+      "name": "Hurghada",
+      "country": "Egypt",
+      "region": "Africa",
+      "type": "Beach",
+      "budget": "Mid-range",
+      "dailyBudget": 75,
+      "image": "wiki:Hurghada",
+      "description": "Red Sea beaches, island trips and vibrant marina life.",
+      "highlights": [
+        "Giftun Islands",
+        "Hurghada Marina",
+        "El Mina Mosque",
+        "Desert Safari"
+      ],
+      "activities": [
+        {
+          "id": "hurghada-act-1",
+          "name": "Giftun Island National Park boat trip",
+          "category": "Sea & Islands",
+          "duration": "5–6 hours",
+          "price": 35,
+          "description": "Boat excursion for swimming and snorkelling around the Giftun Islands.",
+          "image": "wiki:Giftun Island"
+        },
+        {
+          "id": "hurghada-act-2",
+          "name": "Orange Bay",
+          "category": "Beach",
+          "duration": "Full day",
+          "price": 45,
+          "description": "Spend time at the well-known beach club on Giftun Island.",
+          "image": "wiki:Orange Bay (Egypt)"
+        },
+        {
+          "id": "hurghada-act-3",
+          "name": "Hurghada Marina promenade",
+          "category": "Explore",
+          "duration": "2 hours",
+          "price": 0,
+          "description": "Walk beside yachts, cafés and waterfront restaurants.",
+          "image": "wiki:Hurghada Marina"
+        },
+        {
+          "id": "hurghada-act-4",
+          "name": "El Mina Mosque",
+          "category": "Culture",
+          "duration": "1 hour",
+          "price": 0,
+          "description": "Visit the prominent mosque near the marina.",
+          "image": "wiki:El Mina Mosque"
+        },
+        {
+          "id": "hurghada-act-5",
+          "name": "Hurghada Grand Aquarium",
+          "category": "Family",
+          "duration": "2 hours",
+          "price": 18,
+          "description": "Explore marine exhibits and the underwater tunnel.",
+          "image": "wiki:Hurghada Grand Aquarium"
+        },
+        {
+          "id": "hurghada-act-6",
+          "name": "Desert quad biking safari",
+          "category": "Adventure",
+          "duration": "3–4 hours",
+          "price": 28,
+          "description": "Join a guided quad-bike trip into the Eastern Desert.",
+          "image": "commons:Dahab - Egypte 07-2012 (7609939934).jpg"
+        },
+        {
+          "id": "hurghada-act-7",
+          "name": "Mahmya Island beach day",
+          "category": "Beach",
+          "duration": "Full day",
+          "price": 48,
+          "description": "Relax on the beach and enjoy Red Sea views.",
+          "image": "wiki:Mahmya Island"
+        },
+        {
+          "id": "hurghada-act-8",
+          "name": "Dolphin House (Sha'ab Samadai) excursion",
+          "category": "Sea & Islands",
+          "duration": "Full day",
+          "price": 55,
+          "description": "A boat trip to a reef area known for dolphin encounters.",
+          "image": "photo:https://dive-marsaalam.com/images/sites/shaab-samadai.webp"
+        }
+      ]
+    },
+    {
+      "id": "cairo",
+      "name": "Cairo",
+      "country": "Egypt",
+      "region": "Africa",
+      "type": "Culture",
+      "budget": "Budget",
+      "dailyBudget": 55,
+      "image": "wiki:Cairo",
+      "description": "Ancient landmarks, museums, historic markets and Nile experiences.",
+      "highlights": [
+        "Giza Pyramids",
+        "Egyptian Museum",
+        "Khan el-Khalili",
+        "Citadel of Saladin"
+      ],
+      "activities": [
+        {
+          "id": "cairo-act-1",
+          "name": "Giza Pyramids and Great Sphinx",
+          "category": "History",
+          "duration": "4 hours",
+          "price": 20,
+          "description": "Explore the Giza Plateau and the Great Sphinx.",
+          "image": "wiki:Great Sphinx of Giza"
+        },
+        {
+          "id": "cairo-act-2",
+          "name": "Grand Egyptian Museum",
+          "category": "Culture",
+          "duration": "3–4 hours",
+          "price": 25,
+          "description": "Discover the collections and galleries at the Grand Egyptian Museum.",
+          "image": "commons:The Grand Egyptian Museum.jpg"
+        },
+        {
+          "id": "cairo-act-3",
+          "name": "Egyptian Museum in Tahrir",
+          "category": "Culture",
+          "duration": "2 hours",
+          "price": 12,
+          "description": "Visit the historic museum in Tahrir Square.",
+          "image": "commons:Egyptian museum at Tahrir Square, Cairo..jpg"
+        },
+        {
+          "id": "cairo-act-4",
+          "name": "Khan el-Khalili Bazaar",
+          "category": "Shopping",
+          "duration": "2 hours",
+          "price": 0,
+          "description": "Browse traditional shops and cafés in the historic bazaar.",
+          "image": "wiki:Khan el-Khalili"
+        },
+        {
+          "id": "cairo-act-5",
+          "name": "Saladin Citadel and Mosque of Muhammad Ali",
+          "category": "History",
+          "duration": "2–3 hours",
+          "price": 10,
+          "description": "Explore the citadel and its landmark mosque.",
+          "image": "wiki:Cairo Citadel"
+        },
+        {
+          "id": "cairo-act-6",
+          "name": "Coptic Cairo walking tour",
+          "category": "Culture",
+          "duration": "2 hours",
+          "price": 8,
+          "description": "Visit historic churches and landmarks in Old Cairo.",
+          "image": "wiki:Coptic Cairo"
+        },
+        {
+          "id": "cairo-act-7",
+          "name": "Al-Azhar Park",
+          "category": "Nature",
+          "duration": "2 hours",
+          "price": 5,
+          "description": "Enjoy landscaped gardens and views over historic Cairo.",
+          "image": "wiki:Al-Azhar Park"
+        },
+        {
+          "id": "cairo-act-8",
+          "name": "Nile dinner cruise",
+          "category": "Food & Views",
+          "duration": "3 hours",
+          "price": 32,
+          "description": "See the city from the Nile during an evening cruise.",
+          "image": "wiki:Nile"
+        }
+      ]
+    },
+    {
+      "id": "luxor",
+      "name": "Luxor",
+      "country": "Egypt",
+      "region": "Africa",
+      "type": "Culture",
+      "budget": "Mid-range",
+      "dailyBudget": 65,
+      "image": "wiki:Luxor",
+      "description": "An open-air museum of temples, royal tombs and Nile scenery.",
+      "highlights": [
+        "Karnak Temple",
+        "Valley of the Kings",
+        "Luxor Temple",
+        "Hatshepsut Temple"
+      ],
+      "activities": [
+        {
+          "id": "luxor-act-1",
+          "name": "Karnak Temple Complex",
+          "category": "History",
+          "duration": "3 hours",
+          "price": 15,
+          "description": "Walk through the vast temple complex and its Great Hypostyle Hall.",
+          "image": "wiki:Precinct of Amun-Re"
+        },
+        {
+          "id": "luxor-act-2",
+          "name": "Valley of the Kings",
+          "category": "History",
+          "duration": "3 hours",
+          "price": 22,
+          "description": "Visit the royal burial ground on Luxor's West Bank.",
+          "image": "wiki:Valley of the Kings"
+        },
+        {
+          "id": "luxor-act-3",
+          "name": "Luxor Temple",
+          "category": "History",
+          "duration": "2 hours",
+          "price": 12,
+          "description": "Explore the temple in the heart of modern Luxor.",
+          "image": "wiki:Luxor Temple"
+        },
+        {
+          "id": "luxor-act-4",
+          "name": "Temple of Hatshepsut at Deir el-Bahari",
+          "category": "History",
+          "duration": "2 hours",
+          "price": 12,
+          "description": "See the terraced mortuary temple beneath the cliffs.",
+          "image": "wiki:Mortuary Temple of Hatshepsut"
+        },
+        {
+          "id": "luxor-act-5",
+          "name": "Colossi of Memnon",
+          "category": "History",
+          "duration": "45 minutes",
+          "price": 0,
+          "description": "Stop at the monumental statues on the West Bank.",
+          "image": "wiki:Colossi of Memnon"
+        },
+        {
+          "id": "luxor-act-6",
+          "name": "Medinet Habu Temple",
+          "category": "History",
+          "duration": "2 hours",
+          "price": 10,
+          "description": "Discover the richly decorated mortuary temple of Ramesses III.",
+          "image": "wiki:Medinet Habu"
+        },
+        {
+          "id": "luxor-act-7",
+          "name": "Nile felucca sunset sail",
+          "category": "Relax",
+          "duration": "1 hour",
+          "price": 12,
+          "description": "Sail on the Nile and enjoy the sunset.",
+          "image": "wiki:Felucca"
+        },
+        {
+          "id": "luxor-act-8",
+          "name": "Hot-air balloon flight over Luxor",
+          "category": "Adventure",
+          "duration": "3 hours",
+          "price": 75,
+          "description": "See the West Bank landscape from above at sunrise.",
+          "image": "wiki:Hot air ballooning"
+        }
+      ]
+    },
+    {
+      "id": "sharm",
+      "name": "Sharm El Sheikh",
+      "country": "Egypt",
+      "region": "Africa",
+      "type": "Beach",
+      "budget": "Budget",
+      "dailyBudget": 80,
+      "image": "wiki:Sharm el-Sheikh",
+      "description": "Red Sea coral reefs, resort beaches and Sinai desert adventures.",
+      "highlights": [
+        "Ras Mohammed",
+        "Naama Bay",
+        "SOHO Square",
+        "Tiran Island"
+      ],
+      "activities": [
+        {
+          "id": "sharm-act-1",
+          "name": "Ras Mohammed National Park",
+          "category": "Nature",
+          "duration": "Half day",
+          "price": 30,
+          "description": "Explore protected coastlines and famous snorkelling reefs.",
+          "image": "wiki:Ras Muhammad National Park"
+        },
+        {
+          "id": "sharm-act-2",
+          "name": "Tiran Island boat trip",
+          "category": "Sea & Islands",
+          "duration": "Full day",
+          "price": 45,
+          "description": "Take a boat excursion to reefs around Tiran Island.",
+          "image": "wiki:Tiran Island"
+        },
+        {
+          "id": "sharm-act-3",
+          "name": "Naama Bay promenade",
+          "category": "Explore",
+          "duration": "2 hours",
+          "price": 0,
+          "description": "Enjoy the waterfront shops, cafés and restaurants.",
+          "image": "wiki:Naama Bay"
+        },
+        {
+          "id": "sharm-act-4",
+          "name": "SOHO Square",
+          "category": "Entertainment",
+          "duration": "2 hours",
+          "price": 0,
+          "description": "Explore the dining and entertainment complex.",
+          "image": "wiki:SOHO Square Sharm El Sheikh"
+        },
+        {
+          "id": "sharm-act-5",
+          "name": "Sharm El Sheikh Old Market",
+          "category": "Shopping",
+          "duration": "2 hours",
+          "price": 0,
+          "description": "Browse local shops and traditional market streets.",
+          "image": "wiki:Old Market, Sharm El Sheikh"
+        },
+        {
+          "id": "sharm-act-6",
+          "name": "Saint Catherine's Monastery day trip",
+          "category": "Culture",
+          "duration": "Full day",
+          "price": 55,
+          "description": "Visit the historic monastery in the Sinai mountains.",
+          "image": "commons:Saint Catherine's Monastery, Sinai, Egypt.jpg"
+        },
+        {
+          "id": "sharm-act-7",
+          "name": "Sinai desert quad safari",
+          "category": "Adventure",
+          "duration": "3 hours",
+          "price": 25,
+          "description": "Join a guided desert ride outside the resort area.",
+          "image": "wiki:Sinai Peninsula"
+        },
+        {
+          "id": "sharm-act-8",
+          "name": "Snorkelling at Shark's Bay",
+          "category": "Sea & Islands",
+          "duration": "3 hours",
+          "price": 18,
+          "description": "Explore accessible Red Sea coral reefs.",
+          "image": "wiki:Snorkelling at Shark's Bay"
+        }
+      ]
+    },
+    {
+      "id": "alexandria",
+      "name": "Alexandria",
+      "country": "Egypt",
+      "region": "Africa",
+      "type": "City",
+      "budget": "Budget",
+      "dailyBudget": 50,
+      "image": "wiki:Alexandria",
+      "description": "Mediterranean waterfront, Greco-Roman heritage and historic gardens.",
+      "highlights": [
+        "Bibliotheca Alexandrina",
+        "Qaitbay Citadel",
+        "Montaza Palace",
+        "Roman Amphitheatre"
+      ],
+      "activities": [
+        {
+          "id": "alexandria-act-1",
+          "name": "Bibliotheca Alexandrina",
+          "category": "Culture",
+          "duration": "2 hours",
+          "price": 5,
+          "description": "Visit the modern library and its cultural exhibitions.",
+          "image": "commons:Bibliotheca Alexandrina GLAM EGY 05.jpg"
+        },
+        {
+          "id": "alexandria-act-2",
+          "name": "Citadel of Qaitbay",
+          "category": "History",
+          "duration": "1–2 hours",
+          "price": 5,
+          "description": "Explore the seaside fortress on the site of the ancient Lighthouse.",
+          "image": "wiki:Citadel of Qaitbay"
+        },
+        {
+          "id": "alexandria-act-3",
+          "name": "Catacombs of Kom el Shoqafa",
+          "category": "History",
+          "duration": "1 hour",
+          "price": 8,
+          "description": "Discover the underground Roman-era tomb complex.",
+          "image": "wiki:Catacombs of Kom el Shoqafa"
+        },
+        {
+          "id": "alexandria-act-4",
+          "name": "Roman Amphitheatre at Kom el-Dikka",
+          "category": "History",
+          "duration": "1 hour",
+          "price": 5,
+          "description": "See the archaeological remains in central Alexandria.",
+          "image": "wiki:Roman Theatre, Alexandria"
+        },
+        {
+          "id": "alexandria-act-5",
+          "name": "Montaza Palace Gardens",
+          "category": "Nature",
+          "duration": "2 hours",
+          "price": 5,
+          "description": "Walk through the gardens beside the Mediterranean.",
+          "image": "wiki:Montaza Palace"
+        },
+        {
+          "id": "alexandria-act-6",
+          "name": "Alexandria National Museum",
+          "category": "Culture",
+          "duration": "1–2 hours",
+          "price": 5,
+          "description": "Learn about the city's layered history.",
+          "image": "wiki:Alexandria National Museum"
+        },
+        {
+          "id": "alexandria-act-7",
+          "name": "Stanley Bridge and Corniche walk",
+          "category": "Explore",
+          "duration": "1 hour",
+          "price": 0,
+          "description": "Enjoy the waterfront promenade and sea views.",
+          "image": "wiki:Stanley Bridge"
+        },
+        {
+          "id": "alexandria-act-8",
+          "name": "Anfushi and Fish Market area",
+          "category": "Food",
+          "duration": "2 hours",
+          "price": 18,
+          "description": "Explore the historic harbour area and local seafood restaurants.",
+          "image": "wiki:Anfushi"
+        }
+      ]
+    },
+    {
+      "id": "aswan",
+      "name": "Aswan",
+      "country": "Egypt",
+      "region": "Africa",
+      "type": "Culture",
+      "budget": "Mid-range",
+      "dailyBudget": 60,
+      "image": "wiki:Aswan",
+      "description": "Nubian culture, island temples and peaceful Nile landscapes.",
+      "highlights": [
+        "Philae Temple",
+        "Nubian Village",
+        "Unfinished Obelisk",
+        "Abu Simbel"
+      ],
+      "activities": [
+        {
+          "id": "aswan-act-1",
+          "name": "Philae Temple",
+          "category": "History",
+          "duration": "2–3 hours",
+          "price": 15,
+          "description": "Reach the island temple by motorboat and explore its monuments.",
+          "image": "wiki:Temple of Isis (Philae)"
+        },
+        {
+          "id": "aswan-act-2",
+          "name": "Nubian Village visit",
+          "category": "Culture",
+          "duration": "2 hours",
+          "price": 15,
+          "description": "Visit a Nubian village and learn about local traditions.",
+          "image": "wiki:Nubian people"
+        },
+        {
+          "id": "aswan-act-3",
+          "name": "Unfinished Obelisk",
+          "category": "History",
+          "duration": "1 hour",
+          "price": 8,
+          "description": "See the ancient granite quarry and unfinished obelisk.",
+          "image": "wiki:Unfinished obelisk"
+        },
+        {
+          "id": "aswan-act-4",
+          "name": "Aswan High Dam",
+          "category": "Engineering",
+          "duration": "1 hour",
+          "price": 5,
+          "description": "Learn about the dam and its role in the Nile.",
+          "image": "wiki:Aswan Dam"
+        },
+        {
+          "id": "aswan-act-5",
+          "name": "Nile felucca around Elephantine Island",
+          "category": "Relax",
+          "duration": "1 hour",
+          "price": 12,
+          "description": "Sail around the islands and riverbanks.",
+          "image": "wiki:Elephantine"
+        },
+        {
+          "id": "aswan-act-6",
+          "name": "Nubian Museum",
+          "category": "Culture",
+          "duration": "2 hours",
+          "price": 8,
+          "description": "Explore Nubian history and heritage.",
+          "image": "wiki:Nubian Museum"
+        },
+        {
+          "id": "aswan-act-7",
+          "name": "Abu Simbel Temples day trip",
+          "category": "History",
+          "duration": "Full day",
+          "price": 45,
+          "description": "Visit the monumental temples of Ramesses II.",
+          "image": "wiki:Abu Simbel temples"
+        },
+        {
+          "id": "aswan-act-8",
+          "name": "Kitchener's Island Botanical Garden",
+          "category": "Nature",
+          "duration": "1–2 hours",
+          "price": 5,
+          "description": "Walk among plants and shaded paths on the island.",
+          "image": "wiki:Kitchener's Island Botanical Garden"
+        }
+      ]
+    },
+    {
+      "id": "dahab",
+      "name": "Dahab",
+      "country": "Egypt",
+      "region": "Africa",
+      "type": "Beach",
+      "budget": "Mid-range",
+      "dailyBudget": 65,
+      "image": "wiki:Dahab",
+      "description": "A laid-back Red Sea town known for diving, lagoons and mountain scenery.",
+      "highlights": [
+        "Blue Hole",
+        "Blue Lagoon",
+        "Lighthouse Reef",
+        "Mount Sinai"
+      ],
+      "activities": [
+        {
+          "id": "dahab-act-1",
+          "name": "Blue Hole",
+          "category": "Sea & Islands",
+          "duration": "3 hours",
+          "price": 10,
+          "description": "Visit the famous shore-access dive and snorkelling site.",
+          "image": "wiki:Blue Hole (Dahab)"
+        },
+        {
+          "id": "dahab-act-2",
+          "name": "Blue Lagoon",
+          "category": "Beach",
+          "duration": "Half day",
+          "price": 20,
+          "description": "Spend time at the remote lagoon north of Dahab.",
+          "image": "wiki:Blue Lagoon (Dahab)"
+        },
+        {
+          "id": "dahab-act-3",
+          "name": "Lighthouse Reef",
+          "category": "Sea & Islands",
+          "duration": "2 hours",
+          "price": 8,
+          "description": "Explore one of Dahab's popular shore-diving areas.",
+          "image": "wiki:Lighthouse Reef (Dahab)"
+        },
+        {
+          "id": "dahab-act-4",
+          "name": "Three Pools",
+          "category": "Sea & Islands",
+          "duration": "3 hours",
+          "price": 12,
+          "description": "Snorkel across a series of reef pools.",
+          "image": "wiki:Three Pools (Dahab)"
+        },
+        {
+          "id": "dahab-act-5",
+          "name": "Dahab promenade and Assalah",
+          "category": "Explore",
+          "duration": "2 hours",
+          "price": 0,
+          "description": "Walk through the town's waterfront and café areas.",
+          "image": "wiki:Assalah, Dahab"
+        },
+        {
+          "id": "dahab-act-6",
+          "name": "Colored Canyon excursion",
+          "category": "Adventure",
+          "duration": "Half day",
+          "price": 35,
+          "description": "Explore the rock formations on a guided desert trip.",
+          "image": "wiki:Colored Canyon, Egypt"
+        },
+        {
+          "id": "dahab-act-7",
+          "name": "Mount Sinai sunrise hike",
+          "category": "Adventure",
+          "duration": "Full night",
+          "price": 45,
+          "description": "Join a guided night hike to the summit.",
+          "image": "wiki:Mount Sinai"
+        },
+        {
+          "id": "dahab-act-8",
+          "name": "Dahab Bedouin dinner",
+          "category": "Food & Culture",
+          "duration": "3 hours",
+          "price": 22,
+          "description": "Enjoy a traditional-style dinner in a desert setting.",
+          "image": "wiki:Bedouin"
+        }
+      ]
+    },
+    {
+      "id": "paris",
+      "name": "Paris",
+      "country": "France",
+      "region": "Europe",
+      "type": "City",
+      "budget": "Premium",
+      "dailyBudget": 180,
+      "image": "wiki:Paris",
+      "description": "Art, architecture, neighbourhood cafés and iconic river views.",
+      "highlights": [
+        "Eiffel Tower",
+        "Louvre Museum",
+        "Notre-Dame",
+        "Montmartre"
+      ],
+      "activities": [
+        {
+          "id": "paris-act-1",
+          "name": "Eiffel Tower",
+          "category": "Landmark",
+          "duration": "2 hours",
+          "price": 32,
+          "description": "Visit the landmark and its observation levels.",
+          "image": "commons:Eiffel tower at Paris.jpg"
+        },
+        {
+          "id": "paris-act-2",
+          "name": "Louvre Museum",
+          "category": "Art & Culture",
+          "duration": "3 hours",
+          "price": 25,
+          "description": "Explore one of the world's major art museums.",
+          "image": "wiki:Louvre"
+        },
+        {
+          "id": "paris-act-3",
+          "name": "Musée d'Orsay",
+          "category": "Art & Culture",
+          "duration": "2–3 hours",
+          "price": 18,
+          "description": "Discover Impressionist and Post-Impressionist collections.",
+          "image": "wiki:Musée d'Orsay"
+        },
+        {
+          "id": "paris-act-4",
+          "name": "Seine river cruise",
+          "category": "Relax",
+          "duration": "1 hour",
+          "price": 18,
+          "description": "See central Paris landmarks from the river.",
+          "image": "wiki:Seine"
+        },
+        {
+          "id": "paris-act-5",
+          "name": "Montmartre and Sacré-Cœur",
+          "category": "Explore",
+          "duration": "2 hours",
+          "price": 0,
+          "description": "Walk the hilltop neighbourhood and visit the basilica.",
+          "image": "wiki:Montmartre"
+        },
+        {
+          "id": "paris-act-6",
+          "name": "Notre-Dame Cathedral area",
+          "category": "History",
+          "duration": "1 hour",
+          "price": 0,
+          "description": "Explore Île de la Cité and the cathedral surroundings.",
+          "image": "wiki:Notre-Dame de Paris"
+        },
+        {
+          "id": "paris-act-7",
+          "name": "Arc de Triomphe and Champs-Élysées",
+          "category": "Landmark",
+          "duration": "2 hours",
+          "price": 16,
+          "description": "Visit the monument and walk along the avenue.",
+          "image": "wiki:Arc de Triomphe"
+        },
+        {
+          "id": "paris-act-8",
+          "name": "Palace of Versailles day trip",
+          "category": "Culture",
+          "duration": "Full day",
+          "price": 25,
+          "description": "Explore the palace and its gardens outside central Paris.",
+          "image": "wiki:Palace of Versailles"
+        }
+      ]
+    },
+    {
+      "id": "istanbul",
+      "name": "Istanbul",
+      "country": "Türkiye",
+      "region": "Asia",
+      "type": "Culture",
+      "budget": "Premium",
+      "dailyBudget": 95,
+      "image": "wiki:Istanbul",
+      "description": "A meeting point of continents with imperial landmarks, bazaars and Bosphorus views.",
+      "highlights": [
+        "Hagia Sophia",
+        "Blue Mosque",
+        "Topkapi Palace",
+        "Grand Bazaar"
+      ],
+      "activities": [
+        {
+          "id": "istanbul-act-1",
+          "name": "Hagia Sophia",
+          "category": "History",
+          "duration": "1–2 hours",
+          "price": 20,
+          "description": "Visit the landmark in the historic Sultanahmet district.",
+          "image": "wiki:Hagia Sophia"
+        },
+        {
+          "id": "istanbul-act-2",
+          "name": "Blue Mosque (Sultan Ahmed Mosque)",
+          "category": "Culture",
+          "duration": "1 hour",
+          "price": 0,
+          "description": "Explore the famous imperial mosque; visitor access follows prayer times.",
+          "image": "wiki:Sultan Ahmed Mosque"
+        },
+        {
+          "id": "istanbul-act-3",
+          "name": "Topkapı Palace",
+          "category": "History",
+          "duration": "3 hours",
+          "price": 25,
+          "description": "Discover the former Ottoman imperial palace.",
+          "image": "wiki:Topkapı Palace"
+        },
+        {
+          "id": "istanbul-act-4",
+          "name": "Basilica Cistern",
+          "category": "History",
+          "duration": "1 hour",
+          "price": 15,
+          "description": "Walk through the atmospheric underground water cistern.",
+          "image": "wiki:Basilica Cistern"
+        },
+        {
+          "id": "istanbul-act-5",
+          "name": "Grand Bazaar",
+          "category": "Shopping",
+          "duration": "2 hours",
+          "price": 0,
+          "description": "Browse the historic covered market.",
+          "image": "wiki:Grand Bazaar, Istanbul"
+        },
+        {
+          "id": "istanbul-act-6",
+          "name": "Spice Bazaar",
+          "category": "Shopping",
+          "duration": "1 hour",
+          "price": 0,
+          "description": "Explore the market's spice and food stalls.",
+          "image": "wiki:Spice Bazaar, Istanbul"
+        },
+        {
+          "id": "istanbul-act-7",
+          "name": "Bosphorus sightseeing cruise",
+          "category": "Views",
+          "duration": "2 hours",
+          "price": 20,
+          "description": "See waterfront palaces and bridges from the water.",
+          "image": "commons:Bosphorus cruise ship Istanbul.jpg"
+        },
+        {
+          "id": "istanbul-act-8",
+          "name": "Galata Tower and Karaköy",
+          "category": "Explore",
+          "duration": "2 hours",
+          "price": 18,
+          "description": "Visit the tower area and explore nearby streets.",
+          "image": "commons:Golden Horn - Galata Tower and the Karaköy shore.jpg"
+        }
+      ]
+    },
+    {
+      "id": "bali",
+      "name": "Bali",
+      "country": "Indonesia",
+      "region": "Asia",
+      "type": "Beach",
+      "budget": "Premium",
+      "dailyBudget": 150,
+      "image": "wiki:Bali",
+      "description": "Tropical coastlines, Hindu temples, rice terraces and island culture.",
+      "highlights": [
+        "Uluwatu Temple",
+        "Ubud Rice Terraces",
+        "Nusa Penida",
+        "Seminyak Beach"
+      ],
+      "activities": [
+        {
+          "id": "bali-act-1",
+          "name": "Uluwatu Temple",
+          "category": "Culture",
+          "duration": "2 hours",
+          "price": 5,
+          "description": "Visit the clifftop temple overlooking the Indian Ocean.",
+          "image": "wiki:Uluwatu Temple"
+        },
+        {
+          "id": "bali-act-2",
+          "name": "Tegallalang Rice Terraces",
+          "category": "Nature",
+          "duration": "2 hours",
+          "price": 5,
+          "description": "Walk through Bali's famous terraced rice landscape.",
+          "image": "commons:Tegallalang Rice Terraces Bali.jpg"
+        },
+        {
+          "id": "bali-act-3",
+          "name": "Sacred Monkey Forest Sanctuary",
+          "category": "Nature",
+          "duration": "2 hours",
+          "price": 8,
+          "description": "Explore the forest sanctuary in Ubud.",
+          "image": "wiki:Sacred Monkey Forest Sanctuary"
+        },
+        {
+          "id": "bali-act-4",
+          "name": "Tirta Empul Temple",
+          "category": "Culture",
+          "duration": "2 hours",
+          "price": 5,
+          "description": "Visit the water temple known for its purification pools.",
+          "image": "wiki:Tirta Empul"
+        },
+        {
+          "id": "bali-act-5",
+          "name": "Nusa Penida island day trip",
+          "category": "Sea & Islands",
+          "duration": "Full day",
+          "price": 45,
+          "description": "Take a boat trip to the island's coastal viewpoints.",
+          "image": "wiki:Nusa Penida"
+        },
+        {
+          "id": "bali-act-6",
+          "name": "Seminyak Beach",
+          "category": "Beach",
+          "duration": "2 hours",
+          "price": 0,
+          "description": "Enjoy the beach and nearby cafés.",
+          "image": "wiki:Seminyak"
+        },
+        {
+          "id": "bali-act-7",
+          "name": "Tanah Lot Temple",
+          "category": "Culture",
+          "duration": "2 hours",
+          "price": 5,
+          "description": "Visit the sea temple, especially around sunset.",
+          "image": "wiki:Tanah Lot"
+        },
+        {
+          "id": "bali-act-8",
+          "name": "Mount Batur sunrise trek",
+          "category": "Adventure",
+          "duration": "Full night",
+          "price": 35,
+          "description": "Join a guided sunrise hike on the volcano.",
+          "image": "wiki:Mount Batur"
+        }
+      ]
+    },
+    {
+      "id": "rome",
+      "name": "Rome",
+      "country": "Italy",
+      "region": "Europe",
+      "type": "City",
+      "budget": "Mid-range",
+      "dailyBudget": 170,
+      "image": "wiki:Rome",
+      "description": "Ancient Roman sites, grand piazzas, art and Italian food.",
+      "highlights": [
+        "Colosseum",
+        "Roman Forum",
+        "Trevi Fountain",
+        "Vatican Museums"
+      ],
+      "activities": [
+        {
+          "id": "rome-act-1",
+          "name": "Colosseum",
+          "category": "History",
+          "duration": "2–3 hours",
+          "price": 20,
+          "description": "Explore the ancient amphitheatre with a timed entry.",
+          "image": "wiki:Colosseum"
+        },
+        {
+          "id": "rome-act-2",
+          "name": "Roman Forum and Palatine Hill",
+          "category": "History",
+          "duration": "2 hours",
+          "price": 20,
+          "description": "Walk through the centre of ancient Roman public life.",
+          "image": "wiki:Roman Forum"
+        },
+        {
+          "id": "rome-act-3",
+          "name": "Vatican Museums and Sistine Chapel",
+          "category": "Art & Culture",
+          "duration": "3 hours",
+          "price": 30,
+          "description": "Discover the Vatican collections and Sistine Chapel.",
+          "image": "commons:Vatican Sistine Chapel 2020 ceiling.jpg"
+        },
+        {
+          "id": "rome-act-4",
+          "name": "St Peter's Basilica",
+          "category": "Culture",
+          "duration": "1–2 hours",
+          "price": 0,
+          "description": "Visit the major basilica in Vatican City.",
+          "image": "wiki:St Peter's Basilica"
+        },
+        {
+          "id": "rome-act-5",
+          "name": "Pantheon",
+          "category": "History",
+          "duration": "1 hour",
+          "price": 5,
+          "description": "See the remarkably preserved ancient Roman temple.",
+          "image": "wiki:Pantheon, Rome"
+        },
+        {
+          "id": "rome-act-6",
+          "name": "Trevi Fountain",
+          "category": "Landmark",
+          "duration": "30 minutes",
+          "price": 0,
+          "description": "Visit the famous Baroque fountain.",
+          "image": "wiki:Trevi Fountain"
+        },
+        {
+          "id": "rome-act-7",
+          "name": "Borghese Gallery and Gardens",
+          "category": "Art & Nature",
+          "duration": "2–3 hours",
+          "price": 15,
+          "description": "Explore the art collection and surrounding gardens.",
+          "image": "wiki:Galleria Borghese"
+        },
+        {
+          "id": "rome-act-8",
+          "name": "Trastevere neighbourhood walk",
+          "category": "Food & Explore",
+          "duration": "2 hours",
+          "price": 15,
+          "description": "Discover narrow lanes, restaurants and local atmosphere.",
+          "image": "wiki:Trastevere"
+        }
+      ]
+    },
+    {
+      "id": "dubai",
+      "name": "Dubai",
+      "country": "United Arab Emirates",
+      "region": "Asia",
+      "type": "City",
+      "budget": "Premium",
+      "dailyBudget": 190,
+      "image": "wiki:Dubai",
+      "description": "Modern architecture, desert experiences, beaches and waterfront districts.",
+      "highlights": [
+        "Burj Khalifa",
+        "Dubai Mall",
+        "Dubai Marina",
+        "Old Dubai"
+      ],
+      "activities": [
+        {
+          "id": "dubai-act-1",
+          "name": "Burj Khalifa At The Top",
+          "category": "Landmark",
+          "duration": "2 hours",
+          "price": 45,
+          "description": "Visit the observation decks in the world's tallest building.",
+          "image": "wiki:Burj Khalifa"
+        },
+        {
+          "id": "dubai-act-2",
+          "name": "Dubai Mall and Dubai Fountain",
+          "category": "Explore",
+          "duration": "3 hours",
+          "price": 0,
+          "description": "Explore the mall and watch the fountain show.",
+          "image": "wiki:The Dubai Mall"
+        },
+        {
+          "id": "dubai-act-3",
+          "name": "Museum of the Future",
+          "category": "Culture",
+          "duration": "2 hours",
+          "price": 40,
+          "description": "Visit the immersive future-focused museum.",
+          "image": "wiki:Museum of the Future"
+        },
+        {
+          "id": "dubai-act-4",
+          "name": "Al Fahidi Historical Neighbourhood",
+          "category": "Culture",
+          "duration": "2 hours",
+          "price": 0,
+          "description": "Walk through restored lanes and heritage buildings.",
+          "image": "wiki:Al Fahidi"
+        },
+        {
+          "id": "dubai-act-5",
+          "name": "Dubai Creek abra ride and souks",
+          "category": "Explore",
+          "duration": "1 hour",
+          "price": 2,
+          "description": "Cross the creek by traditional abra and visit the souks.",
+          "image": "wiki:Dubai Creek"
+        },
+        {
+          "id": "dubai-act-6",
+          "name": "Dubai Marina and JBR Walk",
+          "category": "Explore",
+          "duration": "2 hours",
+          "price": 0,
+          "description": "Enjoy the waterfront promenade and beach district.",
+          "image": "wiki:Dubai Marina"
+        },
+        {
+          "id": "dubai-act-7",
+          "name": "Desert safari with dinner",
+          "category": "Adventure",
+          "duration": "6 hours",
+          "price": 55,
+          "description": "Join a guided desert excursion with evening camp activities.",
+          "image": "wiki:Arabian Desert"
+        },
+        {
+          "id": "dubai-act-8",
+          "name": "Palm Jumeirah viewpoint",
+          "category": "Views",
+          "duration": "1 hour",
+          "price": 25,
+          "description": "Enjoy views over the Palm and coastline.",
+          "image": "wiki:Palm Jumeirah"
+        }
+      ]
+    },
+    {
+      "id": "maldives",
+      "name": "Maldives",
+      "country": "Maldives",
+      "region": "Asia",
+      "type": "Beach",
+      "budget": "Premium",
+      "dailyBudget": 220,
+      "image": "commons:Aerial shot, Maldives.jpg",
+      "description": "Coral atolls, turquoise lagoons and island resort experiences.",
+      "highlights": [
+        "Snorkelling reefs",
+        "Sandbank picnic",
+        "Island hopping",
+        "Sunset cruise"
+      ],
+      "activities": [
+        {
+          "id": "maldives-act-1",
+          "name": "House reef snorkelling",
+          "category": "Sea & Islands",
+          "duration": "2 hours",
+          "price": 35,
+          "description": "Explore coral and marine life around the resort island.",
+          "image": "wiki:House reef"
+        },
+        {
+          "id": "maldives-act-2",
+          "name": "Sandbank picnic",
+          "category": "Beach",
+          "duration": "Half day",
+          "price": 65,
+          "description": "Take a boat to a small sandbank for a beach picnic.",
+          "image": "wiki:Sandbank"
+        },
+        {
+          "id": "maldives-act-3",
+          "name": "Local island visit",
+          "category": "Culture",
+          "duration": "Half day",
+          "price": 45,
+          "description": "Visit an inhabited island and learn about local life.",
+          "image": "wiki:Maafushi"
+        },
+        {
+          "id": "maldives-act-4",
+          "name": "Dolphin sunset cruise",
+          "category": "Sea & Islands",
+          "duration": "2 hours",
+          "price": 55,
+          "description": "Join an evening boat trip to look for dolphins.",
+          "image": "wiki:Spinner dolphin"
+        },
+        {
+          "id": "maldives-act-5",
+          "name": "Guided scuba diving",
+          "category": "Adventure",
+          "duration": "Half day",
+          "price": 85,
+          "description": "Explore an atoll dive site with a certified dive centre.",
+          "image": "wiki:Scuba diving"
+        },
+        {
+          "id": "maldives-act-6",
+          "name": "Traditional fishing trip",
+          "category": "Sea & Islands",
+          "duration": "2 hours",
+          "price": 45,
+          "description": "Experience a local fishing excursion.",
+          "image": "wiki:Fishing in the Maldives"
+        },
+        {
+          "id": "maldives-act-7",
+          "name": "Paddleboarding in the lagoon",
+          "category": "Adventure",
+          "duration": "1 hour",
+          "price": 25,
+          "description": "Explore the calm lagoon by paddleboard.",
+          "image": "wiki:Standup paddleboarding"
+        },
+        {
+          "id": "maldives-act-8",
+          "name": "Resort spa treatment",
+          "category": "Relax",
+          "duration": "1 hour",
+          "price": 75,
+          "description": "Enjoy a spa session at the island resort.",
+          "image": "wiki:Spa"
+        }
+      ]
+    }
+  ],
+  "flights": [
+    {
+      "id": "hurghada-flight-1",
+      "airline": "EgyptAir",
+      "code": "Sample itinerary",
+      "to": "Hurghada",
+      "depart": "07:30",
+      "arrive": "09:00",
+      "duration": "1h 30m",
+      "stops": "Non-stop option",
+      "price": 90,
+      "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "hurghada-flight-2",
+      "airline": "Air Cairo",
+      "code": "Sample itinerary",
+      "to": "Hurghada",
+      "depart": "12:15",
+      "arrive": "13:45",
+      "duration": "1h 30m",
+      "stops": "Connecting option",
+      "price": 115,
+      "image": "https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "hurghada-flight-3",
+      "airline": "Nile Air",
+      "code": "Sample itinerary",
+      "to": "Hurghada",
+      "depart": "18:20",
+      "arrive": "19:50",
+      "duration": "1h 30m",
+      "stops": "Connecting option",
+      "price": 145,
+      "image": "https://images.unsplash.com/photo-1506015391300-4802dc74de2e?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "cairo-flight-1",
+      "airline": "EgyptAir",
+      "code": "Sample itinerary",
+      "to": "Cairo",
+      "depart": "07:30",
+      "arrive": "09:00",
+      "duration": "1h 30m",
+      "stops": "Non-stop option",
+      "price": 102,
+      "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "cairo-flight-2",
+      "airline": "Air Cairo",
+      "code": "Sample itinerary",
+      "to": "Cairo",
+      "depart": "12:15",
+      "arrive": "13:45",
+      "duration": "1h 30m",
+      "stops": "Connecting option",
+      "price": 129,
+      "image": "https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "cairo-flight-3",
+      "airline": "Nile Air",
+      "code": "Sample itinerary",
+      "to": "Cairo",
+      "depart": "18:20",
+      "arrive": "19:50",
+      "duration": "1h 30m",
+      "stops": "Connecting option",
+      "price": 161,
+      "image": "https://images.unsplash.com/photo-1506015391300-4802dc74de2e?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "luxor-flight-1",
+      "airline": "EgyptAir",
+      "code": "Sample itinerary",
+      "to": "Luxor",
+      "depart": "07:30",
+      "arrive": "09:00",
+      "duration": "1h 30m",
+      "stops": "Non-stop option",
+      "price": 114,
+      "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "luxor-flight-2",
+      "airline": "Air Cairo",
+      "code": "Sample itinerary",
+      "to": "Luxor",
+      "depart": "12:15",
+      "arrive": "13:45",
+      "duration": "1h 30m",
+      "stops": "Connecting option",
+      "price": 143,
+      "image": "https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "luxor-flight-3",
+      "airline": "Nile Air",
+      "code": "Sample itinerary",
+      "to": "Luxor",
+      "depart": "18:20",
+      "arrive": "19:50",
+      "duration": "1h 30m",
+      "stops": "Connecting option",
+      "price": 177,
+      "image": "https://images.unsplash.com/photo-1506015391300-4802dc74de2e?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "sharm-flight-1",
+      "airline": "EgyptAir",
+      "code": "Sample itinerary",
+      "to": "Sharm El Sheikh",
+      "depart": "07:30",
+      "arrive": "09:00",
+      "duration": "1h 30m",
+      "stops": "Non-stop option",
+      "price": 126,
+      "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "sharm-flight-2",
+      "airline": "Air Cairo",
+      "code": "Sample itinerary",
+      "to": "Sharm El Sheikh",
+      "depart": "12:15",
+      "arrive": "13:45",
+      "duration": "1h 30m",
+      "stops": "Connecting option",
+      "price": 157,
+      "image": "https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "sharm-flight-3",
+      "airline": "Nile Air",
+      "code": "Sample itinerary",
+      "to": "Sharm El Sheikh",
+      "depart": "18:20",
+      "arrive": "19:50",
+      "duration": "1h 30m",
+      "stops": "Connecting option",
+      "price": 193,
+      "image": "https://images.unsplash.com/photo-1506015391300-4802dc74de2e?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "alexandria-flight-1",
+      "airline": "EgyptAir",
+      "code": "Sample itinerary",
+      "to": "Alexandria",
+      "depart": "07:30",
+      "arrive": "09:00",
+      "duration": "1h 30m",
+      "stops": "Non-stop option",
+      "price": 138,
+      "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "alexandria-flight-2",
+      "airline": "Air Cairo",
+      "code": "Sample itinerary",
+      "to": "Alexandria",
+      "depart": "12:15",
+      "arrive": "13:45",
+      "duration": "1h 30m",
+      "stops": "Connecting option",
+      "price": 171,
+      "image": "https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "alexandria-flight-3",
+      "airline": "Nile Air",
+      "code": "Sample itinerary",
+      "to": "Alexandria",
+      "depart": "18:20",
+      "arrive": "19:50",
+      "duration": "1h 30m",
+      "stops": "Connecting option",
+      "price": 209,
+      "image": "https://images.unsplash.com/photo-1506015391300-4802dc74de2e?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "aswan-flight-1",
+      "airline": "EgyptAir",
+      "code": "Sample itinerary",
+      "to": "Aswan",
+      "depart": "07:30",
+      "arrive": "09:00",
+      "duration": "1h 30m",
+      "stops": "Non-stop option",
+      "price": 150,
+      "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "aswan-flight-2",
+      "airline": "Air Cairo",
+      "code": "Sample itinerary",
+      "to": "Aswan",
+      "depart": "12:15",
+      "arrive": "13:45",
+      "duration": "1h 30m",
+      "stops": "Connecting option",
+      "price": 185,
+      "image": "https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "aswan-flight-3",
+      "airline": "Nile Air",
+      "code": "Sample itinerary",
+      "to": "Aswan",
+      "depart": "18:20",
+      "arrive": "19:50",
+      "duration": "1h 30m",
+      "stops": "Connecting option",
+      "price": 225,
+      "image": "https://images.unsplash.com/photo-1506015391300-4802dc74de2e?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "dahab-flight-1",
+      "airline": "EgyptAir",
+      "code": "Sample itinerary",
+      "to": "Dahab",
+      "depart": "07:30",
+      "arrive": "09:00",
+      "duration": "1h 30m",
+      "stops": "Non-stop option",
+      "price": 162,
+      "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "dahab-flight-2",
+      "airline": "Air Cairo",
+      "code": "Sample itinerary",
+      "to": "Dahab",
+      "depart": "12:15",
+      "arrive": "13:45",
+      "duration": "1h 30m",
+      "stops": "Connecting option",
+      "price": 199,
+      "image": "https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "dahab-flight-3",
+      "airline": "Nile Air",
+      "code": "Sample itinerary",
+      "to": "Dahab",
+      "depart": "18:20",
+      "arrive": "19:50",
+      "duration": "1h 30m",
+      "stops": "Connecting option",
+      "price": 241,
+      "image": "https://images.unsplash.com/photo-1506015391300-4802dc74de2e?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "paris-flight-1",
+      "airline": "Air France",
+      "code": "Sample itinerary",
+      "to": "Paris",
+      "depart": "07:30",
+      "arrive": "09:00",
+      "duration": "1h 30m",
+      "stops": "Non-stop option",
+      "price": 174,
+      "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "paris-flight-2",
+      "airline": "EgyptAir",
+      "code": "Sample itinerary",
+      "to": "Paris",
+      "depart": "12:15",
+      "arrive": "13:45",
+      "duration": "1h 30m",
+      "stops": "Connecting option",
+      "price": 213,
+      "image": "https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "paris-flight-3",
+      "airline": "Turkish Airlines",
+      "code": "Sample itinerary",
+      "to": "Paris",
+      "depart": "18:20",
+      "arrive": "19:50",
+      "duration": "1h 30m",
+      "stops": "Connecting option",
+      "price": 257,
+      "image": "https://images.unsplash.com/photo-1506015391300-4802dc74de2e?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "istanbul-flight-1",
+      "airline": "Turkish Airlines",
+      "code": "Sample itinerary",
+      "to": "Istanbul",
+      "depart": "07:30",
+      "arrive": "09:00",
+      "duration": "1h 30m",
+      "stops": "Non-stop option",
+      "price": 186,
+      "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "istanbul-flight-2",
+      "airline": "EgyptAir",
+      "code": "Sample itinerary",
+      "to": "Istanbul",
+      "depart": "12:15",
+      "arrive": "13:45",
+      "duration": "1h 30m",
+      "stops": "Connecting option",
+      "price": 227,
+      "image": "https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "istanbul-flight-3",
+      "airline": "Pegasus Airlines",
+      "code": "Sample itinerary",
+      "to": "Istanbul",
+      "depart": "18:20",
+      "arrive": "19:50",
+      "duration": "1h 30m",
+      "stops": "Connecting option",
+      "price": 273,
+      "image": "https://images.unsplash.com/photo-1506015391300-4802dc74de2e?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "bali-flight-1",
+      "airline": "Garuda Indonesia",
+      "code": "Sample itinerary",
+      "to": "Bali",
+      "depart": "07:30",
+      "arrive": "09:00",
+      "duration": "1h 30m",
+      "stops": "Non-stop option",
+      "price": 198,
+      "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "bali-flight-2",
+      "airline": "Singapore Airlines",
+      "code": "Sample itinerary",
+      "to": "Bali",
+      "depart": "12:15",
+      "arrive": "13:45",
+      "duration": "1h 30m",
+      "stops": "Connecting option",
+      "price": 241,
+      "image": "https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "bali-flight-3",
+      "airline": "Qatar Airways",
+      "code": "Sample itinerary",
+      "to": "Bali",
+      "depart": "18:20",
+      "arrive": "19:50",
+      "duration": "1h 30m",
+      "stops": "Connecting option",
+      "price": 289,
+      "image": "https://images.unsplash.com/photo-1506015391300-4802dc74de2e?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "rome-flight-1",
+      "airline": "ITA Airways",
+      "code": "Sample itinerary",
+      "to": "Rome",
+      "depart": "07:30",
+      "arrive": "09:00",
+      "duration": "1h 30m",
+      "stops": "Non-stop option",
+      "price": 210,
+      "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "rome-flight-2",
+      "airline": "EgyptAir",
+      "code": "Sample itinerary",
+      "to": "Rome",
+      "depart": "12:15",
+      "arrive": "13:45",
+      "duration": "1h 30m",
+      "stops": "Connecting option",
+      "price": 255,
+      "image": "https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "rome-flight-3",
+      "airline": "Turkish Airlines",
+      "code": "Sample itinerary",
+      "to": "Rome",
+      "depart": "18:20",
+      "arrive": "19:50",
+      "duration": "1h 30m",
+      "stops": "Connecting option",
+      "price": 305,
+      "image": "https://images.unsplash.com/photo-1506015391300-4802dc74de2e?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "dubai-flight-1",
+      "airline": "Emirates",
+      "code": "Sample itinerary",
+      "to": "Dubai",
+      "depart": "07:30",
+      "arrive": "09:00",
+      "duration": "1h 30m",
+      "stops": "Non-stop option",
+      "price": 222,
+      "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "dubai-flight-2",
+      "airline": "flydubai",
+      "code": "Sample itinerary",
+      "to": "Dubai",
+      "depart": "12:15",
+      "arrive": "13:45",
+      "duration": "1h 30m",
+      "stops": "Connecting option",
+      "price": 269,
+      "image": "https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "dubai-flight-3",
+      "airline": "Etihad Airways",
+      "code": "Sample itinerary",
+      "to": "Dubai",
+      "depart": "18:20",
+      "arrive": "19:50",
+      "duration": "1h 30m",
+      "stops": "Connecting option",
+      "price": 321,
+      "image": "https://images.unsplash.com/photo-1506015391300-4802dc74de2e?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "maldives-flight-1",
+      "airline": "Emirates",
+      "code": "Sample itinerary",
+      "to": "Maldives",
+      "depart": "07:30",
+      "arrive": "09:00",
+      "duration": "1h 30m",
+      "stops": "Non-stop option",
+      "price": 234,
+      "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "maldives-flight-2",
+      "airline": "Qatar Airways",
+      "code": "Sample itinerary",
+      "to": "Maldives",
+      "depart": "12:15",
+      "arrive": "13:45",
+      "duration": "1h 30m",
+      "stops": "Connecting option",
+      "price": 283,
+      "image": "https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    },
+    {
+      "id": "maldives-flight-3",
+      "airline": "Etihad Airways",
+      "code": "Sample itinerary",
+      "to": "Maldives",
+      "depart": "18:20",
+      "arrive": "19:50",
+      "duration": "1h 30m",
+      "stops": "Connecting option",
+      "price": 337,
+      "image": "https://images.unsplash.com/photo-1506015391300-4802dc74de2e?auto=format&fit=crop&w=700&q=80",
+      "from": "Cairo"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "hurghada-hotel-1",
+      "name": "Steigenberger ALDAU Beach Hotel",
+      "city": "Hurghada",
+      "stars": 3,
+      "price": 65,
+      "rating": 4.2,
+      "tag": "Good value",
+      "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Wi-Fi",
+        "Breakfast option",
+        "Convenient location"
+      ]
+    },
+    {
+      "id": "hurghada-hotel-2",
+      "name": "Hilton Hurghada Plaza",
+      "city": "Hurghada",
+      "stars": 4,
+      "price": 95,
+      "rating": 4.5,
+      "tag": "Guest favourite",
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Restaurant",
+        "Wi-Fi",
+        "Guest services"
+      ]
+    },
+    {
+      "id": "hurghada-hotel-3",
+      "name": "Jaz Aquamarine Resort",
+      "city": "Hurghada",
+      "stars": 5,
+      "price": 145,
+      "rating": 4.8,
+      "tag": "Premium stay",
+      "image": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Pool or leisure facilities",
+        "Restaurant",
+        "Premium stay"
+      ]
+    },
+    {
+      "id": "cairo-hotel-1",
+      "name": "Cairo Marriott Hotel & Omar Khayyam Casino",
+      "city": "Cairo",
+      "stars": 3,
+      "price": 70,
+      "rating": 4.2,
+      "tag": "Good value",
+      "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Wi-Fi",
+        "Breakfast option",
+        "Convenient location"
+      ]
+    },
+    {
+      "id": "cairo-hotel-2",
+      "name": "Kempinski Nile Hotel Garden City Cairo",
+      "city": "Cairo",
+      "stars": 4,
+      "price": 102,
+      "rating": 4.5,
+      "tag": "Guest favourite",
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Restaurant",
+        "Wi-Fi",
+        "Guest services"
+      ]
+    },
+    {
+      "id": "cairo-hotel-3",
+      "name": "Steigenberger Hotel El Tahrir",
+      "city": "Cairo",
+      "stars": 5,
+      "price": 154,
+      "rating": 4.8,
+      "tag": "Premium stay",
+      "image": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Pool or leisure facilities",
+        "Restaurant",
+        "Premium stay"
+      ]
+    },
+    {
+      "id": "luxor-hotel-1",
+      "name": "Sofitel Winter Palace Luxor",
+      "city": "Luxor",
+      "stars": 3,
+      "price": 75,
+      "rating": 4.2,
+      "tag": "Good value",
+      "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Wi-Fi",
+        "Breakfast option",
+        "Convenient location"
+      ]
+    },
+    {
+      "id": "luxor-hotel-2",
+      "name": "Steigenberger Nile Palace Luxor",
+      "city": "Luxor",
+      "stars": 4,
+      "price": 109,
+      "rating": 4.5,
+      "tag": "Guest favourite",
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Restaurant",
+        "Wi-Fi",
+        "Guest services"
+      ]
+    },
+    {
+      "id": "luxor-hotel-3",
+      "name": "Hilton Luxor Resort & Spa",
+      "city": "Luxor",
+      "stars": 5,
+      "price": 163,
+      "rating": 4.8,
+      "tag": "Premium stay",
+      "image": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Pool or leisure facilities",
+        "Restaurant",
+        "Premium stay"
+      ]
+    },
+    {
+      "id": "sharm-hotel-1",
+      "name": "Rixos Premium Seagate",
+      "city": "Sharm El Sheikh",
+      "stars": 3,
+      "price": 80,
+      "rating": 4.2,
+      "tag": "Good value",
+      "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Wi-Fi",
+        "Breakfast option",
+        "Convenient location"
+      ]
+    },
+    {
+      "id": "sharm-hotel-2",
+      "name": "Four Seasons Resort Sharm El Sheikh",
+      "city": "Sharm El Sheikh",
+      "stars": 4,
+      "price": 116,
+      "rating": 4.5,
+      "tag": "Guest favourite",
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Restaurant",
+        "Wi-Fi",
+        "Guest services"
+      ]
+    },
+    {
+      "id": "sharm-hotel-3",
+      "name": "SUNRISE Arabian Beach Resort",
+      "city": "Sharm El Sheikh",
+      "stars": 5,
+      "price": 172,
+      "rating": 4.8,
+      "tag": "Premium stay",
+      "image": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Pool or leisure facilities",
+        "Restaurant",
+        "Premium stay"
+      ]
+    },
+    {
+      "id": "alexandria-hotel-1",
+      "name": "Four Seasons Hotel Alexandria at San Stefano",
+      "city": "Alexandria",
+      "stars": 3,
+      "price": 85,
+      "rating": 4.2,
+      "tag": "Good value",
+      "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Wi-Fi",
+        "Breakfast option",
+        "Convenient location"
+      ]
+    },
+    {
+      "id": "alexandria-hotel-2",
+      "name": "Steigenberger Cecil Hotel",
+      "city": "Alexandria",
+      "stars": 4,
+      "price": 123,
+      "rating": 4.5,
+      "tag": "Guest favourite",
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Restaurant",
+        "Wi-Fi",
+        "Guest services"
+      ]
+    },
+    {
+      "id": "alexandria-hotel-3",
+      "name": "Hilton Alexandria Corniche",
+      "city": "Alexandria",
+      "stars": 5,
+      "price": 181,
+      "rating": 4.8,
+      "tag": "Premium stay",
+      "image": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Pool or leisure facilities",
+        "Restaurant",
+        "Premium stay"
+      ]
+    },
+    {
+      "id": "aswan-hotel-1",
+      "name": "Sofitel Legend Old Cataract Aswan",
+      "city": "Aswan",
+      "stars": 3,
+      "price": 90,
+      "rating": 4.2,
+      "tag": "Good value",
+      "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Wi-Fi",
+        "Breakfast option",
+        "Convenient location"
+      ]
+    },
+    {
+      "id": "aswan-hotel-2",
+      "name": "Mövenpick Resort Aswan",
+      "city": "Aswan",
+      "stars": 4,
+      "price": 130,
+      "rating": 4.5,
+      "tag": "Guest favourite",
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Restaurant",
+        "Wi-Fi",
+        "Guest services"
+      ]
+    },
+    {
+      "id": "aswan-hotel-3",
+      "name": "Tolip Aswan Hotel",
+      "city": "Aswan",
+      "stars": 5,
+      "price": 190,
+      "rating": 4.8,
+      "tag": "Premium stay",
+      "image": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Pool or leisure facilities",
+        "Restaurant",
+        "Premium stay"
+      ]
+    },
+    {
+      "id": "dahab-hotel-1",
+      "name": "JAZ Dahabeya",
+      "city": "Dahab",
+      "stars": 3,
+      "price": 95,
+      "rating": 4.2,
+      "tag": "Good value",
+      "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Wi-Fi",
+        "Breakfast option",
+        "Convenient location"
+      ]
+    },
+    {
+      "id": "dahab-hotel-2",
+      "name": "Safir Dahab Resort",
+      "city": "Dahab",
+      "stars": 4,
+      "price": 137,
+      "rating": 4.5,
+      "tag": "Guest favourite",
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Restaurant",
+        "Wi-Fi",
+        "Guest services"
+      ]
+    },
+    {
+      "id": "dahab-hotel-3",
+      "name": "Tropitel Dahab Oasis",
+      "city": "Dahab",
+      "stars": 5,
+      "price": 199,
+      "rating": 4.8,
+      "tag": "Premium stay",
+      "image": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Pool or leisure facilities",
+        "Restaurant",
+        "Premium stay"
+      ]
+    },
+    {
+      "id": "paris-hotel-1",
+      "name": "Hôtel Le Six",
+      "city": "Paris",
+      "stars": 3,
+      "price": 100,
+      "rating": 4.2,
+      "tag": "Good value",
+      "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Wi-Fi",
+        "Breakfast option",
+        "Convenient location"
+      ]
+    },
+    {
+      "id": "paris-hotel-2",
+      "name": "Pullman Paris Tour Eiffel",
+      "city": "Paris",
+      "stars": 4,
+      "price": 144,
+      "rating": 4.5,
+      "tag": "Guest favourite",
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Restaurant",
+        "Wi-Fi",
+        "Guest services"
+      ]
+    },
+    {
+      "id": "paris-hotel-3",
+      "name": "Novotel Paris Centre Tour Eiffel",
+      "city": "Paris",
+      "stars": 5,
+      "price": 208,
+      "rating": 4.8,
+      "tag": "Premium stay",
+      "image": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Pool or leisure facilities",
+        "Restaurant",
+        "Premium stay"
+      ]
+    },
+    {
+      "id": "istanbul-hotel-1",
+      "name": "Sura Hagia Sophia Hotel",
+      "city": "Istanbul",
+      "stars": 3,
+      "price": 105,
+      "rating": 4.2,
+      "tag": "Good value",
+      "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Wi-Fi",
+        "Breakfast option",
+        "Convenient location"
+      ]
+    },
+    {
+      "id": "istanbul-hotel-2",
+      "name": "CVK Park Bosphorus Hotel Istanbul",
+      "city": "Istanbul",
+      "stars": 4,
+      "price": 151,
+      "rating": 4.5,
+      "tag": "Guest favourite",
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Restaurant",
+        "Wi-Fi",
+        "Guest services"
+      ]
+    },
+    {
+      "id": "istanbul-hotel-3",
+      "name": "Swissôtel The Bosphorus Istanbul",
+      "city": "Istanbul",
+      "stars": 5,
+      "price": 217,
+      "rating": 4.8,
+      "tag": "Premium stay",
+      "image": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Pool or leisure facilities",
+        "Restaurant",
+        "Premium stay"
+      ]
+    },
+    {
+      "id": "bali-hotel-1",
+      "name": "AYANA Resort Bali",
+      "city": "Bali",
+      "stars": 3,
+      "price": 110,
+      "rating": 4.2,
+      "tag": "Good value",
+      "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Wi-Fi",
+        "Breakfast option",
+        "Convenient location"
+      ]
+    },
+    {
+      "id": "bali-hotel-2",
+      "name": "Alila Seminyak",
+      "city": "Bali",
+      "stars": 4,
+      "price": 158,
+      "rating": 4.5,
+      "tag": "Guest favourite",
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Restaurant",
+        "Wi-Fi",
+        "Guest services"
+      ]
+    },
+    {
+      "id": "bali-hotel-3",
+      "name": "Maya Ubud Resort & Spa",
+      "city": "Bali",
+      "stars": 5,
+      "price": 226,
+      "rating": 4.8,
+      "tag": "Premium stay",
+      "image": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Pool or leisure facilities",
+        "Restaurant",
+        "Premium stay"
+      ]
+    },
+    {
+      "id": "rome-hotel-1",
+      "name": "Hotel Artemide",
+      "city": "Rome",
+      "stars": 3,
+      "price": 115,
+      "rating": 4.2,
+      "tag": "Good value",
+      "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Wi-Fi",
+        "Breakfast option",
+        "Convenient location"
+      ]
+    },
+    {
+      "id": "rome-hotel-2",
+      "name": "The Hoxton Rome",
+      "city": "Rome",
+      "stars": 4,
+      "price": 165,
+      "rating": 4.5,
+      "tag": "Guest favourite",
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Restaurant",
+        "Wi-Fi",
+        "Guest services"
+      ]
+    },
+    {
+      "id": "rome-hotel-3",
+      "name": "NH Collection Roma Fori Imperiali",
+      "city": "Rome",
+      "stars": 5,
+      "price": 235,
+      "rating": 4.8,
+      "tag": "Premium stay",
+      "image": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Pool or leisure facilities",
+        "Restaurant",
+        "Premium stay"
+      ]
+    },
+    {
+      "id": "dubai-hotel-1",
+      "name": "Rove Downtown",
+      "city": "Dubai",
+      "stars": 3,
+      "price": 120,
+      "rating": 4.2,
+      "tag": "Good value",
+      "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Wi-Fi",
+        "Breakfast option",
+        "Convenient location"
+      ]
+    },
+    {
+      "id": "dubai-hotel-2",
+      "name": "Address Downtown",
+      "city": "Dubai",
+      "stars": 4,
+      "price": 172,
+      "rating": 4.5,
+      "tag": "Guest favourite",
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Restaurant",
+        "Wi-Fi",
+        "Guest services"
+      ]
+    },
+    {
+      "id": "dubai-hotel-3",
+      "name": "Atlantis The Palm",
+      "city": "Dubai",
+      "stars": 5,
+      "price": 244,
+      "rating": 4.8,
+      "tag": "Premium stay",
+      "image": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Pool or leisure facilities",
+        "Restaurant",
+        "Premium stay"
+      ]
+    },
+    {
+      "id": "maldives-hotel-1",
+      "name": "Kuramathi Maldives",
+      "city": "Maldives",
+      "stars": 3,
+      "price": 125,
+      "rating": 4.2,
+      "tag": "Good value",
+      "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Wi-Fi",
+        "Breakfast option",
+        "Convenient location"
+      ]
+    },
+    {
+      "id": "maldives-hotel-2",
+      "name": "Meeru Maldives Resort Island",
+      "city": "Maldives",
+      "stars": 4,
+      "price": 179,
+      "rating": 4.5,
+      "tag": "Guest favourite",
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Restaurant",
+        "Wi-Fi",
+        "Guest services"
+      ]
+    },
+    {
+      "id": "maldives-hotel-3",
+      "name": "Villa Nautica Paradise Island Resort",
+      "city": "Maldives",
+      "stars": 5,
+      "price": 253,
+      "rating": 4.8,
+      "tag": "Premium stay",
+      "image": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=900&q=80",
+      "features": [
+        "Pool or leisure facilities",
+        "Restaurant",
+        "Premium stay"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+@model List<Flight>
+@{
+    ViewData["Title"] = "Flights";
+    ViewBag.Page = "flights";
+    ViewBag.Css = "flights.css";
+    var destinations = ViewBag.Destinations as List<Destination> ?? new List<Destination>();
+}
+
+<section class="page-hero">
+    <div class="container">
+        <span class="eyebrow">Sample routes</span>
+        <h1>Flights from Cairo.</h1>
+        <p>These times and prices are demo data for the course. Use them to compare options while you plan.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <form class="filter-row" method="get">
+            <select name="destinationId" onchange="this.form.submit()">
+                <option value="">All destinations</option>
+                @foreach (var item in destinations)
+                {
+                    <option value="@item.Id" selected="@(ViewBag.DestinationId as string == item.Id)">@item.Name</option>
+                }
+            </select>
+        </form>
+
+        @if (Model.Count == 0)
+        {
+            <div class="empty-state">
+                <h3>No sample flights for this filter.</h3>
+            </div>
+        }
+
+        @foreach (var flight in Model)
+        {
+            <article class="choice-card">
+                <img src="@flight.ImageUrl" alt="@flight.Airline" />
+                <div>
+                    <span class="tag">@flight.Stops</span>
+                    <h3>@flight.Airline</h3>
+                    <div class="flight-route">
+                        <div>
+                            <div class="flight-time">@flight.Depart</div>
+                            <p>@flight.FromCity</p>
+                        </div>
+                        <div class="flight-line"></div>
+                        <div>
+                            <div class="flight-time">@flight.Arrive</div>
+                            <p>@flight.ToCity</p>
+                        </div>
+                    </div>
+                    <p class="muted">@flight.Duration · @flight.Code</p>
+                </div>
+                <div class="choice-action">
+                    <div class="price">$@flight.Price.ToString("0")<small>sample fare</small></div>
+                    <a class="btn btn-primary btn-small" href="@Url.Action("Plan", "Trips")?destinationId=@flight.DestinationId">Use in planner</a>
+                </div>
+            </article>
+        }
+    </div>
+</section>

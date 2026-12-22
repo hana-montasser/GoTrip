@@ -1,0 +1,20 @@
+/* Destination Details page styles */
+.destination-cover {
+    height:430px;
+    width:100%;
+    object-fit:cover;
+    border-radius:24px
+}
+.highlight-list {
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap
+}
+.highlight-list span {
+    background:white;
+    padding:9px 14px;
+    border-radius:99px;
+    border:1px solid var(--line)
+}
+
+@media (max-width: 760px) { .destination-cover { height: 280px; } }

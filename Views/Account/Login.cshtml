@@ -1,0 +1,42 @@
+@model LoginViewModel
+@{
+    ViewData["Title"] = "Log in";
+    ViewBag.Page = "login";
+    ViewBag.Css = "account.css";
+}
+
+<section class="page-hero">
+    <div class="container">
+        <span class="eyebrow">Welcome back</span>
+        <h1>Log in with Gmail.</h1>
+        <p>Use the Gmail address you registered with. Your saved places and trips will be waiting.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="form-card account-card">
+            <form id="login-form" method="post" action="@Url.Action("Login", "Account")" novalidate>
+                @Html.AntiForgeryToken()
+                <input type="hidden" name="ReturnUrl" value="@Model.ReturnUrl" />
+                <div asp-validation-summary="ModelOnly" class="muted"></div>
+                <div class="field">
+                    <label for="Email">Gmail</label>
+                    <input id="Email" name="Email" value="@Model.Email" maxlength="80" autocomplete="username" />
+                    <p class="muted" id="error-Email">@Html.ValidationMessageFor(m => m.Email)</p>
+                </div>
+                <div class="field">
+                    <label for="Password">Password</label>
+                    <input id="Password" name="Password" type="password" maxlength="50" autocomplete="current-password" />
+                    <p class="muted" id="error-Password">@Html.ValidationMessageFor(m => m.Password)</p>
+                </div>
+                <button class="btn btn-primary" type="submit">Log in</button>
+                <p class="account-switch">New here? <a href="@Url.Action("Register", "Account", new { returnUrl = Model.ReturnUrl })">Create an account</a></p>
+            </form>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <script src="~/js/account.js"></script>
+}

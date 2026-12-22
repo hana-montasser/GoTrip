@@ -1,0 +1,74 @@
+@model ContactMessage
+@{
+    ViewData["Title"] = "Contact";
+    ViewBag.Page = "contact";
+    ViewBag.Css = "contact.css";
+}
+
+<section class="page-hero">
+    <div class="container">
+        <span class="eyebrow">Say hello</span>
+        <h1>We would love to hear from you.</h1>
+        <p>Ask a question about GoTrip, send feedback, or tell us about a destination you want to see next.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="contact-layout">
+            <aside class="contact-info">
+                <h2>GoTrip desk</h2>
+                <p>E-JUST University<br />CNC111 Network and Web Programming</p>
+                <p>Email: hello@gotrip.demo</p>
+                <p>This form is saved in the project database. It is a course demo, not a live travel company.</p>
+            </aside>
+            <div class="form-card">
+                @if (TempData["Success"] != null)
+                {
+                    <p class="notice">@TempData["Success"]</p>
+                }
+                <form id="contact-form" method="post" action="@Url.Action("Contact", "Home")">
+                    @Html.AntiForgeryToken()
+                    <div class="form-grid">
+                        <div class="field">
+                            <label for="Name">Full name</label>
+                            <input id="Name" name="Name" value="@Model.Name" maxlength="50" />
+                            <p class="muted" id="error-Name">@Html.ValidationMessageFor(m => m.Name)</p>
+                        </div>
+                        <div class="field">
+                            <label for="Email">Email</label>
+                            <input id="Email" name="Email" value="@Model.Email" maxlength="80" />
+                            <p class="muted" id="error-Email">@Html.ValidationMessageFor(m => m.Email)</p>
+                        </div>
+                        <div class="field">
+                            <label for="Phone">Phone (optional)</label>
+                            <input id="Phone" name="Phone" value="@Model.Phone" maxlength="15" />
+                            <p class="muted" id="error-Phone">@Html.ValidationMessageFor(m => m.Phone)</p>
+                        </div>
+                        <div class="field">
+                            <label for="Subject">Subject</label>
+                            <select id="Subject" name="Subject">
+                                <option value="">Choose a topic</option>
+                                <option value="Question" selected="@(Model.Subject == "Question")">Question</option>
+                                <option value="Feedback" selected="@(Model.Subject == "Feedback")">Feedback</option>
+                                <option value="Destination idea" selected="@(Model.Subject == "Destination idea")">Destination idea</option>
+                            </select>
+                            <p class="muted" id="error-Subject">@Html.ValidationMessageFor(m => m.Subject)</p>
+                        </div>
+                        <div class="field full">
+                            <label for="Message">Message</label>
+                            <textarea id="Message" name="Message" rows="5">@Model.Message</textarea>
+                            <p class="muted" id="error-Message">@Html.ValidationMessageFor(m => m.Message)</p>
+                        </div>
+                    </div>
+                    <p id="contact-form-error" class="muted"></p>
+                    <button class="btn btn-primary" type="submit">Send message ↗</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <script src="~/js/contact.js"></script>
+}

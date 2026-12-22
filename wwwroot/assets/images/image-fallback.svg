@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="GoTrip">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a3d48"/>
+      <stop offset="55%" stop-color="#8a5348"/>
+      <stop offset="100%" stop-color="#c45c42"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#sky)"/>
+  <circle cx="920" cy="160" r="70" fill="#e0a63b"/>
+  <path d="M0 430 C 250 360, 500 520, 800 430 C 980 370, 1100 460, 1200 420 L 1200 720 L 0 720 Z" fill="#c17a6a" opacity="0.75"/>
+  <path d="M0 520 C 300 470, 600 600, 1200 500 L 1200 720 L 0 720 Z" fill="#c9897a"/>
+  <text x="80" y="640" font-family="Georgia, serif" font-size="64" fill="#fbf6ec">GoTrip</text>
+</svg>

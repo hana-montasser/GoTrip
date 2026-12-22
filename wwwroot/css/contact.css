@@ -1,0 +1,17 @@
+/* Contact page styles */
+.contact-layout {
+    display:grid;
+    grid-template-columns:.8fr 1.2fr;
+    gap:30px
+}
+.contact-info {
+    background:var(--teal);
+    color:white;
+    padding:35px;
+    border-radius:22px
+}
+.contact-info p {
+    color:rgba(255,255,255,.75)
+}
+
+@media (max-width: 760px) { .contact-layout { grid-template-columns: 1fr; } .contact-info { padding: 25px; } }

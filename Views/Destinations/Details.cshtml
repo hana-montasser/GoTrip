@@ -1,0 +1,57 @@
+@model Destination
+@{
+    ViewData["Title"] = Model.Name;
+    ViewBag.Page = "destinations";
+    ViewBag.Css = "destination-details.css";
+    var highlights = string.IsNullOrWhiteSpace(Model.Highlights)
+        ? new string[0]
+        : Model.Highlights.Split('|');
+    var saved = ViewBag.IsFavorite as bool? == true;
+}
+
+<section class="section">
+    <div class="container">
+        <img class="destination-cover" src="@Model.ImageKey" alt="@Model.Name" />
+        <div class="section-heading" style="margin-top:28px">
+            <span class="eyebrow">@Model.Country · @Model.Type · @Model.Budget</span>
+            <h1>@Model.Name</h1>
+            <p>@Model.Description</p>
+            <p>Suggested daily budget: $@Model.DailyBudget</p>
+            <p>
+                <button class="btn btn-outline btn-small favorite-toggle" data-favorite="@Model.Id" type="button">@(saved ? "♥ Saved" : "♡ Save place")</button>
+                <a class="btn btn-gold btn-small" href="@Url.Action("Plan", "Trips")?destinationId=@Model.Id">Plan this trip ↗</a>
+                <a class="btn btn-outline btn-small" href="@Url.Action("Index", "Flights", new { destinationId = Model.Id })">Sample flights</a>
+                <a class="btn btn-outline btn-small" href="@Url.Action("Index", "Hotels", new { destinationId = Model.Id })">Sample hotels</a>
+            </p>
+        </div>
+        <div class="highlight-list">
+            @foreach (var item in highlights)
+            {
+                <span>@item</span>
+            }
+        </div>
+    </div>
+</section>
+
+<section class="section" style="background:#f3eadb">
+    <div class="container">
+        <div class="section-heading">
+            <span class="eyebrow">Things to do</span>
+            <h2>Activities in @Model.Name</h2>
+        </div>
+        <div class="activity-grid">
+            @foreach (var activity in Model.Activities)
+            {
+                <article class="activity-card">
+                    <img src="@activity.ImageKey" alt="@activity.Name" />
+                    <div class="card-body">
+                        <span class="tag">@activity.Category</span>
+                        <h3>@activity.Name</h3>
+                        <p>@activity.Description</p>
+                        <p class="muted">@activity.Duration · @(activity.Price == 0 ? "Free" : "$" + activity.Price.ToString("0"))</p>
+                    </div>
+                </article>
+            }
+        </div>
+    </div>
+</section>

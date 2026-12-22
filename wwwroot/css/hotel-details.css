@@ -1,0 +1,9 @@
+/* Hotel Details page styles */
+.hotel-detail-image {
+    height:460px;
+    width:100%;
+    object-fit:cover;
+    border-radius:24px
+}
+
+@media (max-width: 760px) { .hotel-detail-image { height: 280px; } }

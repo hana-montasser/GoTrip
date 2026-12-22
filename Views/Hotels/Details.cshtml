@@ -1,0 +1,23 @@
+@model Hotel
+@{
+    ViewData["Title"] = Model.Name;
+    ViewBag.Page = "hotels";
+    ViewBag.Css = "hotel-details.css";
+}
+
+<section class="section">
+    <div class="container">
+        <img class="hotel-detail-image" src="@Model.ImageUrl" alt="@Model.Name" />
+        <div class="section-heading" style="margin-top:28px">
+            <span class="eyebrow">@Model.City · @Model.Stars stars</span>
+            <h1>@Model.Name</h1>
+            <p>Guest rating @Model.Rating · @Model.Tag</p>
+            <p>@Model.Features</p>
+            <div class="price">$@Model.Price.ToString("0")<small>per night, sample rate</small></div>
+            <p>
+                <a class="btn btn-primary" href="@Url.Action("Plan", "Trips")?destinationId=@Model.DestinationId">Add to a trip ↗</a>
+                <a class="btn btn-outline" href="@Url.Action("Index", "Hotels")">All hotels</a>
+            </p>
+        </div>
+    </div>
+</section>

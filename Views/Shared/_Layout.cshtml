@@ -1,0 +1,92 @@
+﻿@inject IAntiforgery Antiforgery
+@{
+    var pageKey = ViewBag.Page as string ?? "";
+    var pageCss = ViewBag.Css as string;
+    var token = Antiforgery.GetAndStoreTokens(Context).RequestToken;
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="GoTrip travel discovery and trip planning platform" name="description" />
+    <meta name="request-verification-token" content="@token" />
+    <title>@ViewData["Title"] | GoTrip</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="~/css/global.css" rel="stylesheet" />
+    @if (!string.IsNullOrWhiteSpace(pageCss))
+    {
+        <link href="~/css/@pageCss" rel="stylesheet" />
+    }
+</head>
+<body data-page="@pageKey" data-logged-in="@(User.Identity != null && User.Identity.IsAuthenticated ? "1" : "0")">
+    <!-- Shared header used on every page -->
+    <header class="site-header">
+        <div class="container navbar">
+            <a class="brand" href="@Url.Action("Index", "Home")"><span class="brand-mark">G</span>GoTrip</a>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Open navigation">☰</button>
+            <nav class="nav-links" id="nav-links">
+                <a class="@(pageKey == "index" ? "active" : "")" href="@Url.Action("Index", "Home")">Home</a>
+                <a class="@(pageKey == "destinations" ? "active" : "")" href="@Url.Action("Index", "Destinations")">Destinations</a>
+                <a class="@(pageKey == "flights" ? "active" : "")" href="@Url.Action("Index", "Flights")">Flights</a>
+                <a class="@(pageKey == "hotels" ? "active" : "")" href="@Url.Action("Index", "Hotels")">Hotels</a>
+                <a class="@(pageKey == "about" ? "active" : "")" href="@Url.Action("About", "Home")">About</a>
+                <a class="@(pageKey == "favorites" ? "active" : "")" href="@Url.Action("Index", "Favorites")">Saved places</a>
+                @if (User.Identity != null && User.Identity.IsAuthenticated)
+                {
+                    <span class="nav-user">Hi, @User.Identity.Name</span>
+                    <form method="post" action="@Url.Action("Logout", "Account")" class="nav-logout-form">
+                        @Html.AntiForgeryToken()
+                        <button class="nav-logout" type="submit">Log out</button>
+                    </form>
+                }
+                else
+                {
+                    <a class="@(pageKey == "login" ? "active" : "")" href="@Url.Action("Login", "Account")">Log in</a>
+                    <a class="@(pageKey == "register" ? "active" : "")" href="@Url.Action("Register", "Account")">Register</a>
+                }
+            </nav>
+            <div class="nav-actions">
+                <a class="btn btn-gold btn-small" href="@Url.Action("Plan", "Trips")">Plan a trip ↗</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        @RenderBody()
+    </main>
+
+    <!-- Shared footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a class="brand" style="color:white" href="@Url.Action("Index", "Home")"><span class="brand-mark">G</span>GoTrip</a>
+                    <p style="max-width:340px;margin-top:18px">Discover places, compare travel options and create a trip that feels like yours.</p>
+                </div>
+                <div>
+                    <h3>Explore</h3>
+                    <p><a href="@Url.Action("Index", "Destinations")">Destinations</a></p>
+                    <p><a href="@Url.Action("Index", "Flights")">Flights</a></p>
+                    <p><a href="@Url.Action("Index", "Hotels")">Hotels</a></p>
+                </div>
+                <div>
+                    <h3>GoTrip</h3>
+                    <p><a href="@Url.Action("About", "Home")">About us</a></p>
+                    <p><a href="@Url.Action("Contact", "Home")">Contact</a></p>
+                    <p><a href="@Url.Action("Plan", "Trips")">Trip planner</a></p>
+                    <p><a href="@Url.Action("Index", "Favorites")">Saved trips</a></p>
+                    <p><a href="@Url.Action("Login", "Account")">Log in</a></p>
+                    <p><a href="@Url.Action("Register", "Account")">Register</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">© 2026 GoTrip. University project demo — sample travel data only.</div>
+        </div>
+    </footer>
+
+    <div aria-live="polite" class="toast" id="toast" role="status"></div>
+    <script src="~/js/common.js"></script>
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

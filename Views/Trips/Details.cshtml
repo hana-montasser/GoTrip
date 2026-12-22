@@ -1,0 +1,71 @@
+@model Trip
+@{
+    ViewData["Title"] = "Your trip";
+    ViewBag.Page = "trip-details";
+    ViewBag.Css = "trip-details.css";
+    var nights = Math.Max(1, (Model.EndDate.Date - Model.StartDate.Date).Days);
+    var activityTotal = Model.TripActivities.Sum(a => a.Activity != null ? a.Activity.Price : 0);
+    var hotelTotal = Model.Hotel != null ? Model.Hotel.Price * nights : 0;
+    var flightTotal = Model.Flight != null ? Model.Flight.Price * Model.Travelers : 0;
+    var grouped = Model.TripActivities
+        .GroupBy(a => a.DayNumber)
+        .OrderBy(g => g.Key);
+}
+
+<section class="section">
+    <div class="container">
+        <div class="trip-detail-header">
+            <div>
+                <span class="eyebrow">Saved itinerary</span>
+                <h1>@Model.Destination.Name</h1>
+                <p>@Model.StartDate.ToString("dd MMM yyyy") — @Model.EndDate.ToString("dd MMM yyyy") · @Model.Travelers traveller(s)</p>
+            </div>
+            <a class="btn btn-outline" href="@Url.Action("Plan", "Trips")">Plan another trip</a>
+        </div>
+
+        <div class="grid grid-2">
+            <article class="card">
+                <div class="card-body">
+                    <span class="tag">Flight</span>
+                    <h3>@Model.Flight.Airline</h3>
+                    <p>@Model.Flight.FromCity → @Model.Flight.ToCity</p>
+                    <p>@Model.Flight.Depart — @Model.Flight.Arrive · @Model.Flight.Duration</p>
+                    <div class="price">$@Model.Flight.Price.ToString("0")<small>sample fare per person</small></div>
+                </div>
+            </article>
+            <article class="card">
+                <div class="card-body">
+                    <span class="tag">Hotel</span>
+                    <h3>@Model.Hotel.Name</h3>
+                    <p>@Model.Hotel.City · @nights night(s)</p>
+                    <p>@Model.Hotel.Features</p>
+                    <div class="price">$@Model.Hotel.Price.ToString("0")<small>sample rate per night</small></div>
+                </div>
+            </article>
+        </div>
+
+        <h2 style="margin-top:40px">Day by day</h2>
+        @if (!grouped.Any())
+        {
+            <p class="muted">No activities were added to this trip.</p>
+        }
+        @foreach (var day in grouped)
+        {
+            <div class="itinerary-day">
+                <h3>Day @day.Key</h3>
+                @foreach (var item in day)
+                {
+                    <p><strong>@item.Activity.Name</strong> — @item.Activity.Duration · @(item.Activity.Price == 0 ? "Free" : "$" + item.Activity.Price.ToString("0"))</p>
+                }
+            </div>
+        }
+
+        <div class="summary-panel" style="position:static;margin-top:30px">
+            <h3>Estimated total</h3>
+            <div class="summary-line"><span>Flights</span><strong>$@flightTotal.ToString("0")</strong></div>
+            <div class="summary-line"><span>Hotel</span><strong>$@hotelTotal.ToString("0")</strong></div>
+            <div class="summary-line"><span>Activities</span><strong>$@activityTotal.ToString("0")</strong></div>
+            <div class="summary-line"><span>Total</span><strong>$@((flightTotal + hotelTotal + activityTotal).ToString("0"))</strong></div>
+        </div>
+    </div>
+</section>

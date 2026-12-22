@@ -1,0 +1,68 @@
+GoTrip — Curated real-place photograph sources
+================================================
+
+The following image references were specifically selected for the places requested.
+They are photographs, not AI-generated artwork. The image URLs resolve directly to
+Wikimedia Commons files or the named dive-site gallery. Internet access is required.
+
+1. Eiffel Tower (Paris)
+   File: Eiffel tower at Paris.jpg
+   Photographer: Jagannayakams
+   License: CC BY-SA 4.0
+   Source: https://commons.wikimedia.org/wiki/File:Eiffel_tower_at_Paris.jpg
+
+2. Maldives destination
+   File: Aerial shot, Maldives.jpg
+   Source: https://commons.wikimedia.org/wiki/File:Aerial_shot,_Maldives.jpg
+
+3. Tegallalang Rice Terraces (Bali)
+   File: Tegallalang Rice Terraces Bali.jpg
+   Photographer: Philip Nalangan
+   License: CC BY 4.0
+   Source: https://commons.wikimedia.org/wiki/File:Tegallalang_Rice_Terraces_Bali.jpg
+
+4. Vatican Museums and Sistine Chapel
+   File: Vatican Sistine Chapel 2020 ceiling.jpg
+   Photographer: Fallaner
+   License: CC BY-SA 4.0
+   Source: https://commons.wikimedia.org/wiki/File:Vatican_Sistine_Chapel_2020_ceiling.jpg
+
+5. Galata Tower and Karaköy
+   File: Golden Horn - Galata Tower and the Karaköy shore.jpg
+   Photographer: Alena Belova / Exhibo
+   License: CC BY-SA 4.0
+   Source: https://commons.wikimedia.org/wiki/File:Golden_Horn_-_Galata_Tower_and_the_Karak%C3%B6y_shore.jpg
+
+6. Bosphorus sightseeing cruise
+   File: Bosphorus cruise ship Istanbul.jpg
+   Photographer: Yulem
+   License: CC BY-SA 4.0
+   Source: https://commons.wikimedia.org/wiki/File:Bosphorus_cruise_ship_Istanbul.jpg
+
+7. Desert quad biking safari (Egypt)
+   File: Dahab - Egypte 07-2012 (7609939934).jpg
+   Photographer: Grand Parc
+   License: CC BY-SA 2.0 (see file page for attribution details)
+   Source: https://commons.wikimedia.org/wiki/File:Dahab_-_Egypte_07-2012_(7609939934).jpg
+
+8. Grand Egyptian Museum
+   File: The Grand Egyptian Museum.jpg
+   Photographer: Mohamed abdelzaher
+   License: CC BY-SA 4.0
+   Source: https://commons.wikimedia.org/wiki/File:The_Grand_Egyptian_Museum.jpg
+
+9. Egyptian Museum at Tahrir Square
+   File: Egyptian museum at Tahrir Square, Cairo..jpg
+   Photographer: Moody867
+   License: CC BY-SA 4.0
+   Source: https://commons.wikimedia.org/wiki/File:Egyptian_museum_at_Tahrir_Square,_Cairo..jpg
+
+10. Dolphin House (Sha'ab Samadai)
+    Source: Dive Marsa Alam dive-site gallery
+    Image: https://dive-marsaalam.com/images/sites/shaab-samadai.webp
+    Note: The image is hosted by the dive-site publisher; its reuse terms are governed
+    by that publisher. Contact the publisher for permission if redistributing the site.
+
+For Wikimedia Commons photographs, retain the author credit and follow the license
+shown on each linked file page. Image providers may change URLs; the app has an
+existing branded fallback if a provider removes a file.

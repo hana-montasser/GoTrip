@@ -1,0 +1,99 @@
+@{
+    ViewData["Title"] = "Trip planner";
+    ViewBag.Page = "trip-planner";
+    ViewBag.Css = "trip-planner.css";
+}
+
+<section class="page-hero">
+    <div class="container">
+        <span class="eyebrow">Build your trip</span>
+        <h1>Plan it day by day.</h1>
+        <p>Choose a destination, dates, a sample flight, a hotel, and activities. Your plan is saved in the database.</p>
+        <div class="steps" id="planner-steps">
+            <span class="step active" data-step="1">1. Destination</span>
+            <span class="step" data-step="2">2. Flight</span>
+            <span class="step" data-step="3">3. Hotel</span>
+            <span class="step" data-step="4">4. Activities</span>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container planner-layout">
+        <div>
+            <section class="planner-step-section" id="step-1">
+                <span class="eyebrow">Step 1</span>
+                <h2>Where are you going?</h2>
+                <p>Destinations are loaded with XML from the server.</p>
+                <div class="destination-options" id="destination-options-list"></div>
+                <div class="trip-details-fields form-grid">
+                    <div class="field">
+                        <label for="start-date">Start date</label>
+                        <input id="start-date" type="date" />
+                    </div>
+                    <div class="field">
+                        <label for="end-date">End date</label>
+                        <input id="end-date" type="date" />
+                    </div>
+                    <div class="field">
+                        <label for="travelers">Travellers</label>
+                        <input id="travelers" type="number" min="1" max="10" value="1" />
+                    </div>
+                </div>
+                <p class="muted" id="step-1-error"></p>
+                <div class="planner-actions">
+                    <button class="btn btn-primary" id="to-step-2" type="button">Next: flights ↗</button>
+                </div>
+            </section>
+
+            <section class="planner-step-section" id="step-2" hidden="hidden">
+                <span class="eyebrow">Step 2</span>
+                <h2>Pick a sample flight</h2>
+                <div class="option-list" id="flight-options"></div>
+                <p class="muted" id="step-2-error"></p>
+                <div class="planner-actions planner-actions-between">
+                    <button class="btn btn-outline" id="back-1" type="button">Back</button>
+                    <button class="btn btn-primary" id="to-step-3" type="button">Next: hotels ↗</button>
+                </div>
+            </section>
+
+            <section class="planner-step-section" id="step-3" hidden="hidden">
+                <span class="eyebrow">Step 3</span>
+                <h2>Pick a hotel</h2>
+                <div class="option-list" id="hotel-options"></div>
+                <p class="muted" id="step-3-error"></p>
+                <div class="planner-actions planner-actions-between">
+                    <button class="btn btn-outline" id="back-2" type="button">Back</button>
+                    <button class="btn btn-primary" id="to-step-4" type="button">Next: activities ↗</button>
+                </div>
+            </section>
+
+            <section class="planner-step-section" id="step-4" hidden="hidden">
+                <span class="eyebrow">Step 4</span>
+                <h2>Choose activities for each day</h2>
+                <div id="day-list"></div>
+                <p class="muted" id="step-4-error"></p>
+                <div class="planner-actions planner-actions-between">
+                    <button class="btn btn-outline" id="back-3" type="button">Back</button>
+                    <button class="btn btn-gold" id="save-trip" type="button">Save my trip ↗</button>
+                </div>
+            </section>
+        </div>
+
+        <aside class="summary-panel">
+            <h3>Trip summary</h3>
+            <div class="summary-line"><span>Destination</span><strong id="sum-destination">—</strong></div>
+            <div class="summary-line"><span>Dates</span><strong id="sum-dates">—</strong></div>
+            <div class="summary-line"><span>Travellers</span><strong id="sum-travelers">1</strong></div>
+            <div class="summary-line"><span>Flight</span><strong id="sum-flight">—</strong></div>
+            <div class="summary-line"><span>Hotel / night</span><strong id="sum-hotel">—</strong></div>
+            <div class="summary-line"><span>Activities</span><strong id="sum-activities">$0</strong></div>
+            <div class="summary-line"><span>Estimated total</span><strong id="sum-total">$0</strong></div>
+            <p class="muted">Sample prices only.</p>
+        </aside>
+    </div>
+</section>
+
+@section Scripts {
+    <script src="~/js/trip-planner.js"></script>
+}

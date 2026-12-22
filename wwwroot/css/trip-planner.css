@@ -1,0 +1,217 @@
+/*
+  Trip Planner page styles.
+  Layout and colors come from global.css; these rules style the planner only.
+*/
+
+.planner-step-section {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 32px;
+  margin-bottom: 24px;
+  box-shadow: 0 12px 35px rgba(11, 60, 73, 0.05);
+}
+
+.destination-options {
+  margin-top: 20px;
+}
+
+.destination-suggestion {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 12px;
+  text-align: left;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #ffffff;
+  cursor: pointer;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.destination-suggestion:hover {
+  border-color: var(--gold);
+  transform: translateY(-2px);
+}
+
+.destination-suggestion.selected {
+  border: 2px solid var(--gold);
+  background: #fffbf2;
+}
+
+.destination-suggestion img {
+  width: 82px;
+  height: 72px;
+  flex: 0 0 82px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.destination-suggestion strong,
+.destination-suggestion small {
+  display: block;
+}
+
+.destination-suggestion small {
+  margin-top: 5px;
+}
+
+.trip-details-fields {
+  margin-top: 28px;
+}
+
+.planner-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.planner-actions-between {
+  justify-content: space-between;
+}
+
+.option-section-title {
+  margin: 32px 0 16px;
+}
+
+.option-list {
+  display: grid;
+  gap: 16px;
+}
+
+.choice-card {
+  display: grid;
+  grid-template-columns: 170px minmax(0, 1fr) 130px;
+  align-items: center;
+  gap: 20px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: #ffffff;
+  cursor: pointer;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.choice-card:has(input:checked) {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(224, 166, 59, 0.14);
+}
+
+.choice-card > img {
+  width: 170px;
+  height: 126px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.choice-description h3 {
+  margin: 6px 0;
+}
+
+.choice-description p {
+  margin: 5px 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.choice-action {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 7px;
+}
+
+.choice-action .price {
+  color: var(--teal);
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.choice-action small {
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.choice-action input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--teal);
+  cursor: pointer;
+}
+
+.day-card {
+  margin-top: 18px;
+}
+
+.selected-activities {
+  margin-top: 8px;
+}
+
+.activity-picker {
+  margin-top: 22px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+.activity-picker h4 {
+  margin-bottom: 16px;
+}
+
+.activity-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.activity-card .card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.activity-card .card-body .btn {
+  margin-top: auto;
+}
+
+.activity-card button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.summary-button {
+  width: 100%;
+  margin-top: 12px;
+}
+
+@media (max-width: 760px) {
+  .planner-step-section {
+    padding: 20px;
+  }
+
+  .choice-card {
+    grid-template-columns: 105px minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .choice-card > img {
+    width: 105px;
+    height: 105px;
+  }
+
+  .choice-action {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .planner-actions {
+    flex-wrap: wrap;
+  }
+
+  .planner-actions .btn {
+    flex: 1;
+  }
+}

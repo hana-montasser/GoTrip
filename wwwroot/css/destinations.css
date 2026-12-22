@@ -1,0 +1,15 @@
+/* Destinations page styles */
+.destination-toolbar {
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+    align-items:center;
+    margin-bottom:28px
+}
+.destination-results {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:24px
+}
+
+@media (max-width: 760px) { .destination-toolbar { align-items: stretch; flex-direction: column; } .destination-results { grid-template-columns: 1fr; } }

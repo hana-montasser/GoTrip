@@ -1,0 +1,65 @@
+@model List<Destination>
+@{
+    ViewData["Title"] = "Saved places";
+    ViewBag.Page = "favorites";
+    ViewBag.Css = "favorites.css";
+    var trips = ViewBag.Trips as List<Trip> ?? new List<Trip>();
+}
+
+<section class="page-hero">
+    <div class="container">
+        <span class="eyebrow">Your list</span>
+        <h1>Saved places.</h1>
+        <p>Places you heart are stored in the GoTrip database for your Gmail account.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        @if (Model.Count == 0)
+        {
+            <div class="empty-state">
+                <h3>You have not saved any places yet.</h3>
+                <p>Open a destination and tap the heart to keep it here.</p>
+                <p><a class="btn btn-primary" href="@Url.Action("Index", "Destinations")">Browse destinations</a></p>
+            </div>
+        }
+        else
+        {
+            <div class="favorites-grid">
+                @foreach (var item in Model)
+                {
+                    <partial name="_DestinationCard" model="item" />
+                }
+            </div>
+        }
+
+        <div class="section-heading" style="margin-top:48px">
+            <span class="eyebrow">Itineraries</span>
+            <h2>Saved trips.</h2>
+            <p>Open a trip saved on your account. It stays here after you log out and log in again.</p>
+        </div>
+        @if (trips.Count == 0)
+        {
+            <div class="empty-state">
+                <h3>You have not saved a trip yet.</h3>
+                <p><a class="btn btn-primary" href="@Url.Action("Plan", "Trips")">Plan a trip</a></p>
+            </div>
+        }
+        else
+        {
+            <div class="saved-trips">
+                @foreach (var trip in trips)
+                {
+                    <article class="saved-trip">
+                        <div>
+                            <h3>@(trip.Destination != null ? trip.Destination.Name : "Trip")</h3>
+                            <p>@trip.StartDate.ToString("dd MMM yyyy") — @trip.EndDate.ToString("dd MMM yyyy") · @trip.Travelers traveller(s)</p>
+                        </div>
+                        <a class="btn btn-gold btn-small" href="@Url.Action("Details", "Trips", new { id = trip.Id })">Open itinerary ↗</a>
+                    </article>
+                }
+            </div>
+        }
+    </div>
+</section>

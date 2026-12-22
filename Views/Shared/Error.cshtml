@@ -1,0 +1,13 @@
+﻿@model ErrorViewModel
+@{
+    ViewData["Title"] = "Something went wrong";
+    ViewBag.Page = "error";
+}
+<section class="page-hero">
+    <div class="container">
+        <span class="eyebrow">Error</span>
+        <h1>This page could not be opened.</h1>
+        <p>Please go back to the home page and try again.</p>
+        <p><a class="btn btn-primary" href="@Url.Action("Index", "Home")">Back home</a></p>
+    </div>
+</section>

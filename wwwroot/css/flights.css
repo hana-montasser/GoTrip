@@ -1,0 +1,19 @@
+/* Flights page styles */
+.flight-route {
+    display:flex;
+    align-items:center;
+    gap:18px
+}
+.flight-time {
+    font-size:1.25rem;
+    font-weight:700;
+    color:var(--teal)
+}
+.flight-line {
+    height:1px;
+    flex:1;
+    background:var(--line);
+    position:relative
+}
+
+@media (max-width: 760px) { .flight-route { gap: 9px; } }

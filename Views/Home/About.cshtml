@@ -1,0 +1,53 @@
+@{
+    ViewData["Title"] = "About";
+    ViewBag.Page = "about";
+    ViewBag.Css = "about.css";
+}
+
+<section class="page-hero">
+    <div class="container">
+        <span class="eyebrow">Our story</span>
+        <h1>Travel planning, made simple.</h1>
+        <p>GoTrip is a student project for CNC111 Network and Web Programming at E-JUST. It helps visitors discover places, compare sample flights and hotels, and save a short itinerary.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="about-story">
+            <div>
+                <span class="eyebrow">Why GoTrip</span>
+                <h2>One place for the trip in your head.</h2>
+                <p>We built a small catalogue of real destinations, with activities, sample flights and hotel ideas. You can save places you like and put together a day-by-day plan without creating an account.</p>
+                <p>Prices and flight times are demo data for the course. Photographs are loaded from Wikipedia, Wikimedia Commons and Openverse when the internet is available.</p>
+            </div>
+            <img alt="Travellers looking over a valley" src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" />
+        </div>
+    </div>
+</section>
+
+<section class="section" style="background:#f3eadb">
+    <div class="container">
+        <div class="section-heading">
+            <span class="eyebrow">What we care about</span>
+            <h2>Simple tools. Clear choices.</h2>
+        </div>
+        <div class="grid grid-3">
+            <article class="value-card">
+                <h3>Discover</h3>
+                <p>Browse @ViewBag.DestinationCount destinations across Egypt and beyond, filtered by style and budget.</p>
+            </article>
+            <article class="value-card">
+                <h3>Compare</h3>
+                <p>Look at sample flights and hotels for the city you picked, then choose what fits.</p>
+            </article>
+            <article class="value-card">
+                <h3>Plan</h3>
+                <p>Build a short itinerary, save it in the database, and open it again from this browser.</p>
+            </article>
+        </div>
+        <p style="margin-top:28px">
+            <a class="btn btn-primary" href="@Url.Action("Contact", "Home")">Contact the team ↗</a>
+        </p>
+    </div>
+</section>

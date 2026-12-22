@@ -1,0 +1,115 @@
+﻿@model List<Destination>
+@{
+    ViewData["Title"] = "Home";
+    ViewBag.Page = "index";
+    ViewBag.Css = "index.css";
+    var all = ViewBag.AllDestinations as List<Destination> ?? new List<Destination>();
+}
+
+<!-- Hero banner -->
+<section class="hero">
+    <div class="container hero-content">
+        <span class="eyebrow">A world of possibilities</span>
+        <h1>Find your next<br />great escape.</h1>
+        <p>From hidden gems to iconic cities, discover places worth travelling for — and plan every detail with ease.</p>
+        <a class="btn btn-gold" href="@Url.Action("Index", "Destinations")">Discover destinations ↗</a>
+    </div>
+</section>
+
+<div class="container">
+    <form class="hero-search" id="home-search" method="get" action="@Url.Action("Index", "Destinations")">
+        <div class="field">
+            <label for="home-destination">Where would you like to go?</label>
+            <input autocomplete="off" id="home-destination" name="q" list="destination-options" placeholder="Try Cairo, Bali, Paris..." />
+            <datalist id="destination-options">
+                @foreach (var item in all)
+                {
+                    <option value="@item.Name"></option>
+                }
+            </datalist>
+        </div>
+        <div class="field">
+            <label for="home-style">Travel style</label>
+            <select id="home-style" name="type">
+                <option value="">Any experience</option>
+                <option>Beach</option>
+                <option>Culture</option>
+                <option>City</option>
+                <option>Adventure</option>
+            </select>
+        </div>
+        <div class="field">
+            <label for="home-budget">Your budget</label>
+            <select id="home-budget" name="budget">
+                <option value="">Any budget</option>
+                <option>Budget</option>
+                <option>Mid-range</option>
+                <option>Premium</option>
+            </select>
+        </div>
+        <button class="btn btn-primary" type="submit">Search places ↗</button>
+    </form>
+</div>
+
+<section class="section">
+    <div class="container">
+        <div class="section-heading">
+            <span class="eyebrow">Curated for you</span>
+            <h2>Places that stay<br />with you.</h2>
+            <p>A few beautiful ideas to get your next journey started.</p>
+        </div>
+        <div class="grid grid-3" id="home-destinations">
+            @foreach (var item in Model)
+            {
+                <partial name="_DestinationCard" model="item" />
+            }
+        </div>
+        <p style="margin-top:30px">
+            <a class="btn btn-outline" href="@Url.Action("Index", "Destinations")">View all destinations ↗</a>
+        </p>
+    </div>
+</section>
+
+<section class="section" style="background:#f3eadb">
+    <div class="container">
+        <div class="home-intro">
+            <div>
+                <span class="eyebrow">A better way to plan</span>
+                <h2>Less scrolling.<br />More exploring.</h2>
+                <p>GoTrip brings destination ideas, sample flights, hotel options and your day-by-day itinerary together in one simple place.</p>
+                <a class="btn btn-primary" href="@Url.Action("Plan", "Trips")">Start planning ↗</a>
+            </div>
+            <img alt="Beautiful mountain lake travel destination" class="home-photo" src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" />
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="section-heading">
+            <span class="eyebrow">How it works</span>
+            <h2>Your trip, your way.</h2>
+        </div>
+        <div class="feature-row">
+            <article>
+                <div class="feature-number">01</div>
+                <h3>Discover</h3>
+                <p>Choose a destination that matches your travel style and budget.</p>
+            </article>
+            <article>
+                <div class="feature-number">02</div>
+                <h3>Compare</h3>
+                <p>Explore sample flights and stays available for that destination.</p>
+            </article>
+            <article>
+                <div class="feature-number">03</div>
+                <h3>Plan</h3>
+                <p>Pick activities for each day and save your personal itinerary.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <script src="~/js/index.js"></script>
+}

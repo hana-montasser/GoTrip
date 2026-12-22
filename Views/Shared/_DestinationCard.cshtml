@@ -1,0 +1,14 @@
+@model Destination
+@{
+    var ids = ViewBag.FavoriteIds as HashSet<string> ?? new HashSet<string>();
+    var saved = ids.Contains(Model.Id);
+}
+<article class="destination-card">
+    <img src="@Model.ImageKey" alt="@Model.Name" loading="lazy" />
+    <div class="destination-info">
+        <p>@Model.Country · @Model.Type</p>
+        <h3>@Model.Name</h3>
+        <a class="btn btn-gold btn-small" href="@Url.Action("Details", "Destinations", new { id = Model.Id })">Explore ↗</a>
+        <button class="favorite-toggle" data-favorite="@Model.Id" aria-label="@(saved ? "Remove" : "Save") @Model.Name" type="button">@(saved ? "♥" : "♡")</button>
+    </div>
+</article>

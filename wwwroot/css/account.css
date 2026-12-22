@@ -1,0 +1,14 @@
+/* Login and register pages */
+.account-card {
+    max-width: 520px;
+}
+.account-card .field {
+    margin-bottom: 16px;
+}
+.account-switch {
+    margin-top: 18px;
+}
+.account-switch a {
+    color: var(--terra);
+    font-weight: 700;
+}
